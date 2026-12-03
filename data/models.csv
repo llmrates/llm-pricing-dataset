@@ -16,9 +16,9 @@ anthropic,Anthropic,claude-haiku-3.5-retired-except-on-bedrock-and-vertex-ai,"Cl
 anthropic,Anthropic,claude-haiku-3.5-retired-except-on-bedrock-and-vertex-ai,"Claude Haiku 3.5 (retired, except on Bedrock and Vertex AI)",Claude,general,,,text,true,true,true,standard,,,,,USD,0.8,0.08,4,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-4.5,Claude Haiku 4.5,Claude,general,,,text,true,true,true,batch,,,,,USD,0.5,,2.5,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-4.5,Claude Haiku 4.5,Claude,general,,,text,true,true,true,standard,,,,,USD,1,0.1,5,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
+anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,batch,,,,,USD,0.05,,0.25,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,batch,0,100000,,,USD,0.05,,0.25,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,batch,100000,,,,USD,0.25,,1.25,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
-anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,batch,,,,,USD,0.05,,0.25,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,standard,0,100000,,,USD,0.1,0.01,0.5,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,standard,100000,,,,USD,0.5,0.05,2.5,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
 anthropic,Anthropic,claude-haiku-5.5,Claude Haiku 5.5,Claude,general,1000000,,text,true,true,true,standard,,,,,USD,0.1,0.01,0.5,,,,,,,,,,,,,,,https://docs.anthropic.com/en/docs/about-claude/pricing
@@ -572,6 +572,13 @@ cursor,Cursor,gpt-5-5,GPT-5.5,GPT,general,,,text,true,false,true,standard,,,,,US
 cursor,Cursor,gpt-5-6-luna,GPT-5.6 Luna,GPT,general,,,text,true,false,true,standard,,,,,USD,0.2,0.02,1.2,,0.25,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
 cursor,Cursor,gpt-5-6-sol,GPT-5.6 Sol,GPT,general,,,text,true,false,true,standard,,,,,USD,4,0.4,20,,5,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
 cursor,Cursor,gpt-5-6-terra,GPT-5.6 Terra,GPT,general,,,text,true,false,true,standard,,,,,USD,2,0.2,12,,2.5,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-1-sol,GPT-6.1 Sol,GPT,general,,,text,true,false,true,standard,,,,,USD,2,0.1,10,,2.5,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-1-terra,GPT-6.1 Terra,GPT,general,,,text,true,false,true,standard,,,,,USD,1,0.05,5,,1.25,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-2-astra,GPT-6.2 Astra,GPT,general,,,text,true,false,true,standard,,,,,USD,8,0.4,40,,10,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-2-sol,GPT-6.2 Sol,GPT,general,,,text,true,false,true,standard,,,,,USD,2,0.1,10,,2.5,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-astra,GPT-6 Astra,GPT,general,,,text,true,false,true,standard,,,,,USD,10,1,50,,12.5,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-luna,GPT-6 Luna,GPT,general,,,text,true,false,true,standard,,,,,USD,0.1,0.01,0.5,,0.125,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
+cursor,Cursor,gpt-6-sol,GPT-6 Sol,GPT,general,,,text,true,false,true,standard,,,,,USD,2,0.2,10,,2.5,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
 cursor,Cursor,grok-4-5,Grok 4.5,Grok,general,,,text,true,false,true,standard,,,,,USD,2,0.5,6,,,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
 cursor,Cursor,grok-4-5-fast,Grok 4.5 (Fast),Grok,general,,,text,true,false,true,standard,,,,,USD,4,1,18,,,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
 cursor,Cursor,grok-4-6,Grok 4.6,Grok,general,,,text,true,false,true,standard,,,,,USD,2,0.5,6,,,,,,,,,,,,,,,https://cursor.com/docs/models-and-pricing
@@ -783,16 +790,16 @@ deepseek,DeepSeek,deepseek-flash,deepseek-flash,DeepSeek,general,1000000,384000,
 deepseek,DeepSeek,deepseek-flash,deepseek-flash,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,CNY,1,0.02,4,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-flash,deepseek-flash,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,USD,0.3,0.006,1.2,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-flash,deepseek-flash,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,CNY,2,0.04,8,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
-deepseek,DeepSeek,deepseek-v4-flash,deepseek-v4-flash,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,CNY,1.5,0.05,4.5,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash,deepseek-v4-flash,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,USD,0.22,0.007,0.66,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
+deepseek,DeepSeek,deepseek-v4-flash,deepseek-v4-flash,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,CNY,1.5,0.05,4.5,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash,deepseek-v4-flash,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,CNY,3,0.1,9,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash,deepseek-v4-flash,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,USD,0.44,0.014,1.32,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,CNY,1.5,0.05,4.5,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,USD,0.22,0.007,0.66,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,CNY,3,0.1,9,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-flash-vision-exp,deepseek-v4-flash-vision-exp,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,USD,0.44,0.014,1.32,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
-deepseek,DeepSeek,deepseek-v4-pro,deepseek-v4-pro,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,USD,0.66,0.022,1.98,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-pro,deepseek-v4-pro,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,CNY,4.5,0.15,13.5,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
+deepseek,DeepSeek,deepseek-v4-pro,deepseek-v4-pro,DeepSeek,general,1000000,384000,text,true,false,true,off_peak,,,off_peak,,USD,0.66,0.022,1.98,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-pro,deepseek-v4-pro,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,CNY,9,0.3,27,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 deepseek,DeepSeek,deepseek-v4-pro,deepseek-v4-pro,DeepSeek,general,1000000,384000,text,true,false,true,standard,,,,,USD,1.32,0.044,3.96,,,,,,,,,,,,,,,https://api-docs.deepseek.com/quick_start/pricing
 fireworks,Fireworks AI,deepseek-v4-1-flash,DeepSeek V4.1 Flash,DeepSeek,general,,,text,false,false,true,priority,,,,,USD,0.375,0.0075,1.5,,,,,,,,,,,,,,,https://fireworks.ai/pricing
@@ -898,14 +905,14 @@ google-gemini,Google,gemini-2.5-flashlink,Gemini 2.5 Flashlink,Gemini,general,,,
 google-gemini,Google,gemini-2.5-flashlink,Gemini 2.5 Flashlink,Gemini,general,,,text|image,true,false,true,standard,,,audio,,USD,1,0.1,2.5,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,Gemini,general,,,image|text,true,false,true,standard,,,text/image/video,,USD,,0.01,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-lite,Gemini 2.5 Flash-Lite,Gemini,general,,,image|text,true,false,true,standard,,,audio,,USD,,0.03,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
-google-gemini,Google,gemini-2.5-flash-litelink,Gemini 2.5 Flash-Litelink,Gemini,general,,,image|text,true,false,true,standard,,,text/image/video,,USD,,0.01,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
-google-gemini,Google,gemini-2.5-flash-litelink,Gemini 2.5 Flash-Litelink,Gemini,general,,,image|text,true,false,true,standard,,,audio,,USD,,0.03,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-2.5-flash-litelink,Gemini 2.5 Flash-Litelink,Gemini,general,,,text|image,true,false,true,standard,,,text/image/video,,USD,,0.01,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-2.5-flash-litelink,Gemini 2.5 Flash-Litelink,Gemini,general,,,text|image,true,false,true,standard,,,audio,,USD,,0.03,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-lite-preview,Gemini 2.5 Flash-Lite Preview,Gemini,general,,,image|text,true,false,true,standard,,,text/image/video,,USD,,0.01,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-lite-preview,Gemini 2.5 Flash-Lite Preview,Gemini,general,,,image|text,true,false,true,standard,,,audio,,USD,,0.03,0.4,,,,0.1,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-native-audio-live-api,Gemini 2.5 Flash Native Audio (Live API),Gemini,general,,,audio|text,true,false,false,standard,,,text/image/video,,USD,0.5,,2,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-native-audio-live-api,Gemini 2.5 Flash Native Audio (Live API),Gemini,general,,,audio|text,true,false,false,standard,,,audio,,USD,3,,12,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
-google-gemini,Google,gemini-2.5-flash-native-audio-live-api-link,Gemini 2.5 Flash Native Audio (Live API)link,Gemini,general,,,text|audio,true,false,false,standard,,,audio,,USD,3,,12,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
-google-gemini,Google,gemini-2.5-flash-native-audio-live-api-link,Gemini 2.5 Flash Native Audio (Live API)link,Gemini,general,,,text|audio,true,false,false,standard,,,text/image/video,,USD,0.5,,2,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-2.5-flash-native-audio-live-api-link,Gemini 2.5 Flash Native Audio (Live API)link,Gemini,general,,,audio|text,true,false,false,standard,,,audio,,USD,3,,12,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-2.5-flash-native-audio-live-api-link,Gemini 2.5 Flash Native Audio (Live API)link,Gemini,general,,,audio|text,true,false,false,standard,,,text/image/video,,USD,0.5,,2,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-preview-tts,Gemini 2.5 Flash Preview TTS,Gemini,general,,,speech,true,false,false,standard,,,,,USD,0.5,,10,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-flash-preview-ttslink,Gemini 2.5 Flash Preview TTSlink,Gemini,general,,,speech,true,false,false,standard,,,,,USD,0.5,,10,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-2.5-pro,Gemini 2.5 Pro,Gemini,general,,,text|image,true,false,true,standard,0,200000,,,USD,1.25,0.125,10,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
@@ -974,6 +981,9 @@ google-gemini,Google,gemini-4-argon,Gemini 4 Argon,Gemini,general,,,text,true,fa
 google-gemini,Google,gemini-4-argonlink,Gemini 4 Argonlink,Gemini,general,,,text,true,false,true,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-4-carbonlink,Gemini 4 Carbonlink,Gemini,general,,,text,true,false,true,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-4-hydrogenlink,Gemini 4 Hydrogenlink,Gemini,general,,,text,true,false,true,standard,,,,,USD,1.5,0.075,7.5,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-4-livelink,Gemini 4 Livelink,Gemini,general,,,text,true,false,false,standard,,,text/image/video,,USD,0.75,,4.5,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-4-livelink,Gemini 4 Livelink,Gemini,general,,,text,true,false,false,standard,,,audio,,USD,3,,12,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
+google-gemini,Google,gemini-4-live-translatelink,Gemini 4 Live Translatelink,Gemini,general,,,text,true,false,false,standard,,,,,USD,3.5,,21,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-4-neonlink,Gemini 4 Neonlink,Gemini,general,,,text,true,false,true,standard,,,,,USD,3,0.15,15,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-embedding,Gemini Embedding,Gemini,general,,,embedding,true,false,false,standard,,,,,USD,0.15,,,,,,,,,,,,,,,,,https://ai.google.dev/gemini-api/docs/pricing
 google-gemini,Google,gemini-embedding-2,Gemini Embedding 2,Gemini,general,,,embedding,true,false,false,standard,,,,,USD,0.2,,,,,,0.45,,,6.5,,,12,,,,,https://ai.google.dev/gemini-api/docs/pricing
@@ -1183,7 +1193,7 @@ vertex-ai,Google Vertex AI,gemini-3-pro-image-nano-banana-pro,Gemini 3 Pro Image
 vertex-ai,Google Vertex AI,gemini-3-pro-image-nano-banana-pro,Gemini 3 Pro Image (Nano Banana Pro),Gemini,general,,,text,true,true,true,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,gemini-4-argon,Gemini 4 Argon,Gemini,general,,,text,true,false,false,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,gemini-4-argon-gemini-4-argon-cyber-permissive,"Gemini 4 Argon (), Gemini 4 Argon Cyber Permissive",Gemini,general,,,text,true,false,true,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
-vertex-ai,Google Vertex AI,gemini-4-carbon,Gemini 4 Carbon,Gemini,general,,,text,true,false,true,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
+vertex-ai,Google Vertex AI,gemini-4-carbon,Gemini 4 Carbon,Gemini,general,,,text,true,false,false,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,gemini-4-carbon-gemini-4-carbon-cyber-permissive,"Gemini 4 Carbon (), Gemini 4 Carbon Cyber Permissive",Gemini,general,,,text,true,false,true,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,gemini-deep-research-agent,Gemini Deep Research Agent,Gemini,general,,,text,true,false,true,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,gemini-embedding,Gemini Embedding,Gemini,embedding,,,embedding,false,true,false,batch,,,,,USD,0.12,,,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
@@ -1247,8 +1257,8 @@ vertex-ai,Google Vertex AI,mistral-small-3-1-25-03,Mistral Small 3.1 (25.03),Mis
 vertex-ai,Google Vertex AI,opus-5,Opus 5,Claude,general,,,text,true,true,true,batch,,200000,,,USD,2.5,0.25,12.5,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,opus-5,Opus 5,Claude,general,,,text,true,true,true,standard,,200000,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,opus-5,Opus 5,Claude,general,,,text,true,true,true,standard,200000,,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
-vertex-ai,Google Vertex AI,opus-5-5,Opus 5.5,Claude,general,,,text,true,true,true,batch,200000,,,,USD,,0.11,,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,opus-5-5,Opus 5.5,Claude,general,,,text,true,true,true,batch,,200000,,,USD,2.5,0.1,12.5,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
+vertex-ai,Google Vertex AI,opus-5-5,Opus 5.5,Claude,general,,,text,true,true,true,batch,200000,,,,USD,,0.11,,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,opus-5-5,Opus 5.5,Claude,general,,,text,true,true,true,standard,,200000,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,opus-5-5,Opus 5.5,Claude,general,,,text,true,true,true,standard,200000,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
 vertex-ai,Google Vertex AI,qwen3-235b-a22b-instruct-2507,Qwen3-235B-A22B-Instruct-2507,Qwen,general,,,text,true,true,false,batch,,,,,USD,0.11,,0.44,,,,,,,,,,,,,,,https://cloud.google.com/vertex-ai/generative-ai/pricing
@@ -1418,8 +1428,8 @@ novita,Novita AI,deepseek-deepseek-r1-distill-qwen-14b,DeepSeek R1 Distill Qwen 
 novita,Novita AI,deepseek-deepseek-r1-distill-qwen-32b,DeepSeek R1 Distill Qwen 32B,Qwen,general,64000,32000,text,false,false,false,standard,,,,,USD,0.3,,0.3,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek-r1-distill-qwen-32b
 novita,Novita AI,deepseek-deepseek-r1-0528-qwen3-8b,DeepSeek R1 Distill Qwen3 8B 0528,Qwen,general,128000,32000,text,false,false,false,standard,,,,,USD,0.06,,0.09,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek-r1-0528-qwen3-8b
 novita,Novita AI,deepseek-deepseek-r1-turbo,DeepSeek R1 Turbo,DeepSeek,general,64000,16000,text,true,false,false,standard,,,,,USD,0.7,,2.5,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek-r1-turbo
-novita,Novita AI,deepseek-deepseek-v3-community,DeepSeek V3,DeepSeek,general,64000,8000,text,true,false,false,standard,,,,,USD,0.89,,0.89,,,,,,,,,,,,,,,https://novita.ai/models/llm/community
 novita,Novita AI,deepseek-deepseek-v3,DeepSeek V3,DeepSeek,general,64000,16000,text,true,false,false,standard,,,,,USD,0.89,,0.89,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek_v3
+novita,Novita AI,deepseek-deepseek-v3-community,DeepSeek V3,DeepSeek,general,64000,8000,text,true,false,false,standard,,,,,USD,0.89,,0.89,,,,,,,,,,,,,,,https://novita.ai/models/llm/community
 novita,Novita AI,deepseek-deepseek-v3-0324,DeepSeek V3 0324,DeepSeek,general,163840,65536,text,true,false,true,standard,,,,,USD,0.27,0.135,1.12,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek-v3-0324
 novita,Novita AI,deepseek-deepseek-v3-1,DeepSeek V3.1,DeepSeek,general,131072,32768,text,true,false,true,standard,,,,,USD,0.27,0.135,1,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek-v3.1
 novita,Novita AI,deepseek-deepseek-v3-1-terminus,DeepSeek V3.1 Terminus,DeepSeek,general,131072,32768,text,true,false,true,standard,,,,,USD,0.27,0.135,1,,,,,,,,,,,,,,,https://novita.ai/models/llm/deepseek-v3.1-terminus
@@ -1455,8 +1465,8 @@ novita,Novita AI,zai-org-glm-4-5-air,GLM 4.5 Air,GLM,general,131072,98304,text,t
 novita,Novita AI,zai-org-glm-4-5v,GLM 4.5V,GLM,general,65536,16384,text,true,false,true,standard,,,,,USD,0.6,0.11,1.8,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.5v
 novita,Novita AI,zai-org-glm-4-6,GLM 4.6,GLM,general,204800,131072,text,true,false,true,standard,,,,,USD,0.55,0.11,2.2,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.6
 novita,Novita AI,zai-org-glm-4-6v,GLM 4.6V,GLM,general,131072,32768,text,true,false,true,standard,,,,,USD,0.3,0.055,0.9,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.6v
-novita,Novita AI,zai-org-glm-4-7,GLM 4.7,GLM,general,204800,131072,text,true,false,true,standard,,,,,USD,0.6,0.11,2.2,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.7
 novita,Novita AI,zai-org-glm-4-7-h,GLM 4.7,GLM,general,204800,131072,text,true,false,true,standard,,,,,USD,0.6,0.11,2.2,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.7-h
+novita,Novita AI,zai-org-glm-4-7,GLM 4.7,GLM,general,204800,131072,text,true,false,true,standard,,,,,USD,0.6,0.11,2.2,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.7
 novita,Novita AI,zai-org-glm-4-7-flash,GLM 4.7 Flash,GLM,general,200000,128000,text,true,false,true,standard,,,,,USD,0.07,0.01,0.4,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-4.7-flash
 novita,Novita AI,zai-org-glm-5,GLM 5,GLM,general,202800,131072,text,true,false,true,standard,,,,,USD,1,0.2,3.2,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5
 novita,Novita AI,zai-org-glm-5-1,GLM 5.1,GLM,general,204800,131072,text,true,false,true,standard,,,,,USD,1.38,0.26,4.4,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5.1
@@ -1464,6 +1474,7 @@ novita,Novita AI,zai-org-glm-5-2,GLM 5.2,GLM,general,1048576,131072,text,true,fa
 novita,Novita AI,zai-org-glm-5-3,GLM 5.3,GLM,general,1048576,131072,text,true,false,true,standard,,,,,USD,1.4,0.26,4.4,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5.3
 novita,Novita AI,zai-org-glm-5-3-flash,GLM 5.3 Flash,GLM,general,1048576,131072,text,true,false,true,standard,,,,,USD,0.15,0.03,0.5,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5.3-flash
 novita,Novita AI,zai-org-glm-5-3-flashx,GLM 5.3 FlashX,GLM,general,1048576,131072,text,true,false,true,standard,,,,,USD,0.37,0.075,1.25,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5.3-flashX
+novita,Novita AI,zai-org-glm-5-3-flash-z-ai,GLM 5.3 Flash Z Ai,GLM,general,1048576,131072,text,true,false,true,standard,,,,,USD,0.15,0.03,0.5,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5.3-flash-z-ai
 novita,Novita AI,zai-org-glm-5-turbo,GLM-5-Turbo,GLM,general,202800,131072,text,true,false,true,standard,,,,,USD,1.2,0.24,4,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5-turbo
 novita,Novita AI,zai-org-glm-5v-turbo,GLM-5V-Turbo,GLM,general,204800,131072,text,true,false,true,standard,,,,,USD,1.2,0.24,4,,,,,,,,,,,,,,,https://novita.ai/models/llm/glm-5v-turbo
 novita,Novita AI,gt-4p,gt-4p,,general,0,131072,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://novita.ai/models/llm/gt-4p
@@ -1604,6 +1615,7 @@ ollama,Ollama,glm-5-1,glm-5.1,GLM,general,,,text,false,false,true,standard,,,,,U
 ollama,Ollama,glm-5-2,glm-5.2,GLM,general,,,text,false,false,true,standard,,,,,USD,1.4,0.26,4.4,,,,,,,,,,,,,,,https://ollama.com/pricing
 ollama,Ollama,glm-5-3,glm-5.3,GLM,general,,,text,false,false,true,standard,,,,,USD,1.4,0.26,4.4,,,,,,,,,,,,,,,https://ollama.com/pricing
 ollama,Ollama,glm-5-3-flash,glm-5.3-flash,GLM,general,,,text,false,false,true,standard,,,,,USD,0.15,0.03,0.5,,,,,,,,,,,,,,,https://ollama.com/pricing
+ollama,Ollama,glm-5-4,glm-5.4,GLM,general,,,text,false,false,true,standard,,,,,USD,1.4,0.26,4.4,,,,,,,,,,,,,,,https://ollama.com/pricing
 ollama,Ollama,gpt-oss-120b,gpt-oss:120b,GPT-OSS,general,,,text,false,false,true,standard,,,,,USD,0.15,0.014,0.6,,,,,,,,,,,,,,,https://ollama.com/pricing
 ollama,Ollama,gpt-oss-20b,gpt-oss:20b,GPT-OSS,general,,,text,false,false,true,standard,,,,,USD,0.07,0.035,0.3,,,,,,,,,,,,,,,https://ollama.com/pricing
 ollama,Ollama,hy4,hy4,,general,,,text,false,false,true,standard,,,,,USD,0.834,0.042,2.501,,,,,,,,,,,,,,,https://ollama.com/pricing
@@ -1684,8 +1696,8 @@ openai,OpenAI,gpt-5.2-pro,gpt-5.2-pro,GPT,general,,,text,true,false,false,batch,
 openai,OpenAI,gpt-5.2-pro,gpt-5.2-pro,GPT,general,,,text,true,false,false,standard,,,,,USD,21,,168,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.3-codex,gpt-5.3-codex,GPT,general,,,text,true,false,true,priority,,,,,USD,3.5,0.35,28,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.3-codex,gpt-5.3-codex,GPT,general,,,text,true,false,true,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-5.4,gpt-5.4,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,2.5,0.25,11.25,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4,gpt-5.4,GPT,general,,,text,true,true,true,batch,,,,,USD,1.25,0.13,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-5.4,gpt-5.4,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,2.5,0.25,11.25,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4,gpt-5.4,GPT,general,,,text,true,true,true,flex,,,long_context,,USD,2.5,0.25,11.25,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4,gpt-5.4,GPT,general,,,text,true,true,true,flex,,,,,USD,1.25,0.13,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4,gpt-5.4,GPT,general,,,text,true,true,true,priority,,,,,USD,5,0.5,30,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
@@ -1698,10 +1710,10 @@ openai,OpenAI,gpt-5.4-mini,gpt-5.4-mini,GPT,general,,,text,true,false,true,stand
 openai,OpenAI,gpt-5.4-nano,gpt-5.4-nano,GPT,general,,,text,true,false,true,batch,,,,,USD,0.1,0.01,0.625,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4-nano,gpt-5.4-nano,GPT,general,,,text,true,false,true,flex,,,,,USD,0.1,0.01,0.625,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4-nano,gpt-5.4-nano,GPT,general,,,text,true,false,true,standard,,,,,USD,0.2,0.02,1.25,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,batch,,,,,USD,15,,90,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,batch,,,long_context,,USD,30,,135,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,flex,,,,,USD,15,,90,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,batch,,,,,USD,15,,90,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,flex,,,long_context,,USD,30,,135,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,flex,,,,,USD,15,,90,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,standard,,,,,USD,30,,180,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.4-pro,gpt-5.4-pro,GPT,general,,,text,true,true,false,standard,,,long_context,,USD,60,,270,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.5,gpt-5.5,GPT,general,,,text,true,true,true,batch,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
@@ -1728,16 +1740,16 @@ openai,OpenAI,gpt-5.6-luna,gpt-5.6-luna,GPT,general,,,text,true,true,true,standa
 openai,OpenAI,gpt-5.6-luna,gpt-5.6-luna,GPT,general,,,text,true,true,true,standard,,,long_context,,USD,0.4,0.04,1.8,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,batch,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,5,0.5,22.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,flex,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,flex,,,long_context,,USD,5,0.5,22.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,flex,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,priority,,,,,USD,10,1,60,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,20,2,90,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,standard,,,,,USD,5,0.5,30,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-sol,gpt-5.6-sol,GPT,general,,,text,true,true,true,standard,,,long_context,,USD,10,1,45,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,batch,,,,,USD,1,0.1,6,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,2,0.2,9,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,flex,,,,,USD,1,0.1,6,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,flex,,,long_context,,USD,2,0.2,9,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,flex,,,,,USD,1,0.1,6,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,priority,,,,,USD,4,0.4,24,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,8,0.8,36,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-5.6-terra,gpt-5.6-terra,GPT,general,,,text,true,true,true,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
@@ -1764,16 +1776,16 @@ openai,OpenAI,gpt-6.1-sol-healthcare,gpt-6.1-sol-healthcare,GPT,general,,,text,t
 openai,OpenAI,gpt-6.1-sol-healthcare,gpt-6.1-sol-healthcare,GPT,general,,,text,true,false,true,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,batch,,,,,USD,0.5,0.025,2.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,1,0.05,3.75,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,flex,,,,,USD,0.5,0.025,2.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,flex,,,long_context,,USD,1,0.05,3.75,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,flex,,,,,USD,0.5,0.025,2.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,priority,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,4,0.2,15,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,standard,,,,,USD,1,0.05,5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.1-terra,gpt-6.1-terra,GPT,general,,,text,true,true,true,standard,,,long_context,,USD,2,0.1,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,batch,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,8,0.4,30,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,priority,,,,,USD,16,0.8,80,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,32,1.6,120,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,priority,,,,,USD,16,0.8,80,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,standard,,,,,USD,8,0.4,40,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-astra,gpt-6.2-astra,GPT,general,,,text,true,true,true,standard,,,long_context,,USD,16,0.8,60,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-astra-healthcare,gpt-6.2-astra-healthcare,GPT,general,,,text,true,false,true,priority,,,,,USD,16,0.8,80,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
@@ -1781,8 +1793,8 @@ openai,OpenAI,gpt-6.2-astra-healthcare,gpt-6.2-astra-healthcare,GPT,general,,,te
 openai,OpenAI,gpt-6.2-astra-law,gpt-6.2-astra-law,GPT,general,,,text,true,false,true,standard,,,,,USD,8,0.4,40,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,batch,,,,,USD,1,0.05,5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,2,0.1,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,8,0.4,30,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,priority,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,8,0.4,30,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,standard,,,long_context,,USD,4,0.2,15,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-sol,gpt-6.2-sol,GPT,general,,,text,true,true,true,standard,,,,,USD,2,0.1,10,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6.2-sol-healthcare,gpt-6.2-sol-healthcare,GPT,general,,,text,true,false,true,priority,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
@@ -1811,8 +1823,8 @@ openai,OpenAI,gpt-6-rosalind,gpt-6-rosalind,GPT,general,,,text,true,false,true,s
 openai,OpenAI,gpt-6-rosalind,gpt-6-rosalind,GPT,general,,,text,true,false,true,standard,,,long_context,,USD,30,3,112.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,batch,,,,,USD,1,0.1,5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,batch,,,long_context,,USD,2,0.2,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
-openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,flex,,,long_context,,USD,2,0.2,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,flex,,,,,USD,1,0.1,5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
+openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,flex,,,long_context,,USD,2,0.2,7.5,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,priority,,,long_context,,USD,8,0.8,30,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,priority,,,,,USD,4,0.4,20,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
 openai,OpenAI,gpt-6-sol,gpt-6-sol,GPT,general,,,text,true,true,true,standard,,,,,USD,2,0.2,10,,,,,,,,,,,,,,,https://developers.openai.com/api/docs/pricing
@@ -2069,7 +2081,7 @@ openrouter,OpenRouter,aion-3-5-mini,AionLabs: Aion 3.5 Mini,,general,262144,3276
 openrouter,OpenRouter,aion-rp-llama-3-1-8b,AionLabs: Aion-RP 1.0 (8B),,general,32768,29491,text,false,false,false,standard,,,,,USD,0.8,,1.6,,,,,,,,,,,,,,,https://openrouter.ai/aion-labs/aion-rp-llama-3.1-8b
 openrouter,OpenRouter,olmo-3-32b-think,AllenAI: Olmo 3 32B Think,,general,65536,58982,text,false,false,false,standard,,,,,USD,0.15,,0.5,,,,,,,,,,,,,,,https://openrouter.ai/allenai/olmo-3-32b-think
 openrouter,OpenRouter,ergo-1-0,Amazon Ergo,,general,1048576,131072,text,true,false,false,standard,,,,,USD,0.9,0.027,2.7,,,,,,,,,,,,,,,https://openrouter.ai/amazon/ergo-1.0
-openrouter,OpenRouter,nova-2-lite-v1,Amazon: Nova 2 Lite,,general,1000000,65535,text|image|video,true,false,false,standard,,,,,USD,0.3,,2.5,,,,,,,,,,,,,,,https://openrouter.ai/amazon/nova-2-lite-v1
+openrouter,OpenRouter,nova-2-lite-v1,Amazon: Nova 2 Lite,,general,1000000,65535,image|video|text,true,false,false,standard,,,,,USD,0.3,,2.5,,,,,,,,,,,,,,,https://openrouter.ai/amazon/nova-2-lite-v1
 openrouter,OpenRouter,nova-lite-v1,Amazon: Nova Lite 1.0,,general,300000,5120,text|image,true,false,false,standard,,,,,USD,0.06,,0.24,,,,,,,,,,,,,,,https://openrouter.ai/amazon/nova-lite-v1
 openrouter,OpenRouter,nova-micro-v1,Amazon: Nova Micro 1.0,,general,128000,5120,text,true,false,false,standard,,,,,USD,0.035,,0.14,,,,,,,,,,,,,,,https://openrouter.ai/amazon/nova-micro-v1
 openrouter,OpenRouter,nova-premier-v1,Amazon: Nova Premier 1.0,,general,1000000,32000,text|image,true,false,false,standard,,,,,USD,2.5,0.625,12.5,,,,,,,,,,,,,,,https://openrouter.ai/amazon/nova-premier-v1
@@ -2080,7 +2092,7 @@ openrouter,OpenRouter,claude-fable-5,Anthropic: Claude Fable 5,Claude,general,10
 openrouter,OpenRouter,claude-fable-5-1,Anthropic: Claude Fable 5.1,Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,10,0.25,50,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-fable-5.1
 openrouter,OpenRouter,claude-fable-5-1-batch,Anthropic: Claude Fable 5.1 (batch),Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,5,0.125,25,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-fable-5.1:batch
 openrouter,OpenRouter,claude-fable-5-2,Anthropic: Claude Fable 5.2,Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,8,0.2,40,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-fable-5.2
-openrouter,OpenRouter,claude-fable-5-2-batch,Anthropic: Claude Fable 5.2 (batch),Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,4,0.1,20,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-fable-5.2:batch
+openrouter,OpenRouter,claude-fable-5-2-batch,Anthropic: Claude Fable 5.2 (batch),Claude,general,1000000,128000,image|text,true,false,false,standard,,,,,USD,4,0.1,20,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-fable-5.2:batch
 openrouter,OpenRouter,claude-fable-5-batch,Anthropic: Claude Fable 5 (batch),Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-fable-5:batch
 openrouter,OpenRouter,claude-fable-latest,Anthropic: Claude Fable Latest,,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,8,0.2,40,,,,,,,,,,,,,,,https://openrouter.ai/~anthropic/claude-fable-latest
 openrouter,OpenRouter,claude-haiku-4-5,Anthropic: Claude Haiku 4.5,Claude,general,200000,64000,text|image,true,false,false,standard,,,,,USD,1,0.1,5,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-haiku-4.5
@@ -2096,7 +2108,7 @@ openrouter,OpenRouter,claude-opus-4-5-batch,Anthropic: Claude Opus 4.5 (batch),C
 openrouter,OpenRouter,claude-opus-4-6,Anthropic: Claude Opus 4.6,Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.6
 openrouter,OpenRouter,claude-opus-4-6-batch,Anthropic: Claude Opus 4.6 (batch),Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,2.5,0.25,12.5,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.6:batch
 openrouter,OpenRouter,claude-opus-4-6-fast,Anthropic: Claude Opus 4.6 (Fast),Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,30,,150,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.6-fast
-openrouter,OpenRouter,claude-opus-4-7,Anthropic: Claude Opus 4.7,Claude,general,1000000,128000,image|text,true,false,false,standard,,,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.7
+openrouter,OpenRouter,claude-opus-4-7,Anthropic: Claude Opus 4.7,Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.7
 openrouter,OpenRouter,claude-opus-4-7-batch,Anthropic: Claude Opus 4.7 (batch),Claude,general,1000000,128000,image|text,true,false,false,standard,,,,,USD,2.5,0.25,12.5,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.7:batch
 openrouter,OpenRouter,claude-opus-4-7-fast,Anthropic: Claude Opus 4.7 (Fast),Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,30,3,150,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.7-fast
 openrouter,OpenRouter,claude-opus-4-8,Anthropic: Claude Opus 4.8,Claude,general,1000000,128000,text|image,true,false,false,standard,,,,,USD,5,0.5,25,,,,,,,,,,,,,,,https://openrouter.ai/anthropic/claude-opus-4.8
@@ -2125,7 +2137,7 @@ openrouter,OpenRouter,trinity-large-thinking,Arcee AI: Trinity Large Thinking,,g
 openrouter,OpenRouter,trinity-mini,Arcee AI: Trinity Mini,,general,131072,131072,text,true,false,false,standard,,,,,USD,0.045,,0.15,,,,,,,,,,,,,,,https://openrouter.ai/arcee-ai/trinity-mini
 openrouter,OpenRouter,virtuoso-large,Arcee AI: Virtuoso Large,,general,131072,64000,text,true,false,false,standard,,,,,USD,0.75,,1.2,,,,,,,,,,,,,,,https://openrouter.ai/arcee-ai/virtuoso-large
 openrouter,OpenRouter,auto-code,Auto Code,,general,2000000,128000,text|image|audio|video,true,false,false,standard,,,,,USD,,,,,,,,,,,,,,,,,,https://openrouter.ai/openrouter/auto-code
-openrouter,OpenRouter,auto,Auto Router,,general,2000000,,text|video|audio|image,true,false,false,standard,,,,,USD,,,,,,,,,,,,,,,,,,https://openrouter.ai/openrouter/auto
+openrouter,OpenRouter,auto,Auto Router,,general,2000000,,text|video|image|audio,true,false,false,standard,,,,,USD,,,,,,,,,,,,,,,,,,https://openrouter.ai/openrouter/auto
 openrouter,OpenRouter,auto-beta,Auto Router (Beta),,general,2000000,128000,text|image|audio|video,true,false,false,standard,,,,,USD,,,,,,,,,,,,,,,,,,https://openrouter.ai/openrouter/auto-beta
 openrouter,OpenRouter,ernie-4-5-300b-a47b,Baidu: ERNIE 4.5 300B A47B ,,general,131072,12000,text,false,false,false,standard,,,,,USD,0.28,,1.1,,,,,,,,,,,,,,,https://openrouter.ai/baidu/ernie-4.5-300b-a47b
 openrouter,OpenRouter,ernie-4-5-vl-28b-a3b,Baidu: ERNIE 4.5 VL 28B A3B,,general,131072,8000,text|image,true,false,false,standard,,,,,USD,0.14,,0.56,,,,,,,,,,,,,,,https://openrouter.ai/baidu/ernie-4.5-vl-28b-a3b
@@ -2149,7 +2161,8 @@ openrouter,OpenRouter,command-r7b-12-2024,Cohere: Command R7B (12-2024),Command,
 openrouter,OpenRouter,north-mini-code-free,Cohere: North Mini Code (free),Command,general,256000,64000,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/cohere/north-mini-code:free
 openrouter,OpenRouter,crouton-alpha,Crouton Alpha,,general,1048576,943718,image|video|text|audio,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/stealth/crouton-alpha
 openrouter,OpenRouter,cogito-v2-1-671b,Deep Cogito: Cogito v2.1 671B,,general,128000,,text,false,false,false,standard,,,,,USD,1.25,,1.25,,,,,,,,,,,,,,,https://openrouter.ai/deepcogito/cogito-v2.1-671b
-openrouter,OpenRouter,deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,,general,1048576,384000,text|image,true,false,false,standard,,,,,USD,0.02,0.001,0.2,,,,,,,,,,,,,,,https://openrouter.ai/~deepseek/deepseek-flash-latest
+openrouter,OpenRouter,deepseek-flash-latest,DeepSeek: DeepSeek Flash Latest,,general,1048576,384000,image|text,true,false,false,standard,,,,,USD,0.02,0.001,0.2,,,,,,,,,,,,,,,https://openrouter.ai/~deepseek/deepseek-flash-latest
+openrouter,OpenRouter,deepseek-flash-latest-tee,DeepSeek: DeepSeek Flash Latest (TEE),,general,1048576,943718,text|image,true,false,false,standard,,,,,USD,0.02,0.001,0.2,,,,,,,,,,,,,,,https://openrouter.ai/~deepseek/deepseek-flash-latest:tee
 openrouter,OpenRouter,deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,,general,1048576,393216,text,true,false,false,off_peak,,,off_peak,,USD,0.66,0.022,1.98,,,,,,,,,,,,,,,https://openrouter.ai/~deepseek/deepseek-pro-latest
 openrouter,OpenRouter,deepseek-pro-latest,DeepSeek: DeepSeek Pro Latest,,general,1048576,393216,text,true,false,false,standard,,,,,USD,0.0999,0.0999,4.4,,,,,,,,,,,,,,,https://openrouter.ai/~deepseek/deepseek-pro-latest
 openrouter,OpenRouter,deepseek-chat,DeepSeek: DeepSeek V3,DeepSeek,general,163840,16000,text,true,false,false,standard,,,,,USD,0.2574,,1.0287,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-chat
@@ -2159,11 +2172,12 @@ openrouter,OpenRouter,deepseek-v3-1-terminus,DeepSeek: DeepSeek V3.1 Terminus,De
 openrouter,OpenRouter,deepseek-v3-2,DeepSeek: DeepSeek V3.2,DeepSeek,general,163840,147456,text,true,false,false,standard,,,,,USD,0.259,0.14,0.8,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v3.2
 openrouter,OpenRouter,deepseek-v3-2-exp,DeepSeek: DeepSeek V3.2 Exp,DeepSeek,general,163840,147456,text,true,false,false,standard,,,,,USD,0.27,,0.41,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v3.2-exp
 openrouter,OpenRouter,deepseek-v4-1-flash,DeepSeek: DeepSeek V4.1 Flash,DeepSeek,general,1048576,943718,text|image,true,false,false,off_peak,,,off_peak,,USD,0.15,0.003,0.6,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash
-openrouter,OpenRouter,deepseek-v4-1-flash,DeepSeek: DeepSeek V4.1 Flash,DeepSeek,general,1048576,943718,text|image,true,false,false,standard,,,,,USD,0.051,0.018,0.567,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash
+openrouter,OpenRouter,deepseek-v4-1-flash,DeepSeek: DeepSeek V4.1 Flash,DeepSeek,general,1048576,943718,text|image,true,false,false,standard,,,,,USD,0.051,0.018,0.48,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash
 openrouter,OpenRouter,deepseek-v4-1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,DeepSeek,general,1048576,384000,text|image,true,false,false,standard,,,,,USD,0.02,0.001,0.2,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017
 openrouter,OpenRouter,deepseek-v4-1-flash-1017-batch,DeepSeek: DeepSeek V4.1 Flash 1017 (batch),DeepSeek,general,1048576,943718,text|image,true,false,false,standard,,,,,USD,0.035,0.0029,0.149,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:batch
+openrouter,OpenRouter,deepseek-v4-1-flash-1017-tee,DeepSeek: DeepSeek V4.1 Flash 1017 (TEE),DeepSeek,general,1048576,943718,text|image,true,false,false,standard,,,,,USD,0.3,0.006,1.2,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017:tee
 openrouter,OpenRouter,deepseek-v4-1-flash-batch,DeepSeek: DeepSeek V4.1 Flash (batch),DeepSeek,general,1048576,384000,image|text,true,false,false,standard,,,,,USD,0.05,0.004,0.15,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4.1-flash:batch
-openrouter,OpenRouter,deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,DeepSeek,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.07,0.04,0.5,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash
+openrouter,OpenRouter,deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash 0423,DeepSeek,general,1048576,393216,text,true,false,false,standard,,,,,USD,0.07,0.04,0.5,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash
 openrouter,OpenRouter,deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,DeepSeek,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.0456,0.035,0.27,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash-0731
 openrouter,OpenRouter,deepseek-v4-flash-0731-batch,DeepSeek: DeepSeek V4 Flash 0731 (batch),DeepSeek,general,1048576,384000,text,true,false,false,standard,,,,,USD,0.048,0.012,0.144,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash-0731:batch
 openrouter,OpenRouter,deepseek-v4-flash-0731-free,DeepSeek: DeepSeek V4 Flash 0731 (free),DeepSeek,general,1048576,393216,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash-0731:free
@@ -2173,11 +2187,11 @@ openrouter,OpenRouter,deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash V
 openrouter,OpenRouter,deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,DeepSeek,general,1048576,262144,text|image,true,false,false,standard,,,,,USD,0.2156,0.00686,0.6468,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp
 openrouter,OpenRouter,deepseek-v4-flash-vision-exp-batch,DeepSeek: DeepSeek V4 Flash Vision Exp (batch),DeepSeek,general,1048576,943718,text|image,true,false,false,standard,,,,,USD,0.11,0.0035,0.33,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp:batch
 openrouter,OpenRouter,deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro 0423,DeepSeek,general,1048576,393216,text,true,false,false,standard,,,,,USD,0.888188,0.2,1.5082,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-pro
-openrouter,OpenRouter,deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,DeepSeek,general,1048576,943718,text,true,false,false,off_peak,,,off_peak,,USD,0.66,0.022,1.98,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-pro-0813
-openrouter,OpenRouter,deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,DeepSeek,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.0999,0.0999,4.4,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-pro-0813
+openrouter,OpenRouter,deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,DeepSeek,general,1048576,393216,text,true,false,false,off_peak,,,off_peak,,USD,0.66,0.022,1.98,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-pro-0813
+openrouter,OpenRouter,deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,DeepSeek,general,1048576,393216,text,true,false,false,standard,,,,,USD,0.0999,0.0999,4.4,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-pro-0813
 openrouter,OpenRouter,deepseek-v4-pro-0813-batch,DeepSeek: DeepSeek V4 Pro 0813 (batch),DeepSeek,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.66,0.022,1.98,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-v4-pro-0813:batch
 openrouter,OpenRouter,deepseek-r1,DeepSeek: R1,DeepSeek,general,64000,16000,text,true,false,false,standard,,,,,USD,0.7,,2.5,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-r1
-openrouter,OpenRouter,deepseek-r1-0528,DeepSeek: R1 0528,DeepSeek,general,163840,147456,text,true,false,false,standard,,,,,USD,0.5,0.35,2.15,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-r1-0528
+openrouter,OpenRouter,deepseek-r1-0528,DeepSeek: R1 0528,DeepSeek,general,163840,32768,text,true,false,false,standard,,,,,USD,0.5,0.35,2.15,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-r1-0528
 openrouter,OpenRouter,deepseek-r1-distill-llama-70b,DeepSeek: R1 Distill Llama 70B,DeepSeek,general,8192,7372,text,false,false,false,standard,,,,,USD,0.8,,0.8,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-r1-distill-llama-70b
 openrouter,OpenRouter,deepseek-r1-distill-qwen-32b,DeepSeek: R1 Distill Qwen 32B,DeepSeek,general,128000,32768,text,false,false,false,standard,,,,,USD,0.29,,0.29,,,,,,,,,,,,,,,https://openrouter.ai/deepseek/deepseek-r1-distill-qwen-32b
 openrouter,OpenRouter,dots-3-note-preview-free,Dots Studio: Dots3-Note Preview (free),,general,512000,460800,image|text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/dots-studio/dots-3-note-preview:free
@@ -2199,7 +2213,7 @@ openrouter,OpenRouter,gemini-2-5-pro-preview,Google: Gemini 2.5 Pro Preview 06-0
 openrouter,OpenRouter,gemini-3-1-flash-lite,Google: Gemini 3.1 Flash Lite,Gemini,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,0.25,0.025,1.5,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-flash-lite
 openrouter,OpenRouter,gemini-3-1-flash-lite-batch,Google: Gemini 3.1 Flash Lite (batch),Gemini,general,1048576,65536,audio|text|image|video,true,false,false,standard,,,,,USD,0.125,0.0125,0.75,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-flash-lite:batch
 openrouter,OpenRouter,gemini-3-1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,Gemini,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,0.25,0.025,1.5,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-flash-lite-preview
-openrouter,OpenRouter,gemini-3-1-pro-preview,Google: Gemini 3.1 Pro Preview,Gemini,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-pro-preview
+openrouter,OpenRouter,gemini-3-1-pro-preview,Google: Gemini 3.1 Pro Preview,Gemini,general,1048576,65536,image|audio|video|text,true,false,false,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-pro-preview
 openrouter,OpenRouter,gemini-3-1-pro-preview-batch,Google: Gemini 3.1 Pro Preview (batch),Gemini,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,1,,6,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-pro-preview:batch
 openrouter,OpenRouter,gemini-3-1-pro-preview-customtools,Google: Gemini 3.1 Pro Preview Custom Tools,Gemini,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.1-pro-preview-customtools
 openrouter,OpenRouter,gemini-3-5-flash,Google: Gemini 3.5 Flash,Gemini,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,1.5,0.15,9,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-3.5-flash
@@ -2222,7 +2236,7 @@ openrouter,OpenRouter,gemini-4-hydrogen,Google: Gemini 4 Hydrogen,Gemini,general
 openrouter,OpenRouter,gemini-4-hydrogen-batch,Google: Gemini 4 Hydrogen (batch),Gemini,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,0.75,0.0375,3.75,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-4-hydrogen:batch
 openrouter,OpenRouter,gemini-4-neon,Google: Gemini 4 Neon,Gemini,general,1048576,943718,video|text|image|audio,true,false,false,standard,,,,,USD,3,0.15,15,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-4-neon
 openrouter,OpenRouter,gemini-4-neon-batch,Google: Gemini 4 Neon (batch),Gemini,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,1.5,0.075,7.5,,,,,,,,,,,,,,,https://openrouter.ai/google/gemini-4-neon:batch
-openrouter,OpenRouter,gemini-carbon-latest,Google: Gemini Carbon Latest,,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://openrouter.ai/~google/gemini-carbon-latest
+openrouter,OpenRouter,gemini-carbon-latest,Google: Gemini Carbon Latest,,general,1048576,943718,image|audio|video|text,true,false,false,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://openrouter.ai/~google/gemini-carbon-latest
 openrouter,OpenRouter,gemini-flash-latest,Google: Gemini Flash Latest,,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,1.5,0.075,7.5,,,,,,,,,,,,,,,https://openrouter.ai/~google/gemini-flash-latest
 openrouter,OpenRouter,gemini-hydrogen-latest,Google: Gemini Hydrogen Latest,,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,1.5,0.075,7.5,,,,,,,,,,,,,,,https://openrouter.ai/~google/gemini-hydrogen-latest
 openrouter,OpenRouter,gemini-neon-latest,Google: Gemini Neon Latest,,general,1048576,65536,text|image|audio|video,true,false,false,standard,,,,,USD,3,0.15,15,,,,,,,,,,,,,,,https://openrouter.ai/~google/gemini-neon-latest
@@ -2232,7 +2246,7 @@ openrouter,OpenRouter,gemini-pro-latest,Google: Gemini Pro Latest,,general,10485
 openrouter,OpenRouter,gemma-2-27b-it,Google: Gemma 2 27B,Gemini,general,8192,2048,text,false,false,false,standard,,,,,USD,0.65,,0.65,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-2-27b-it
 openrouter,OpenRouter,gemma-3-12b-it,Google: Gemma 3 12B,Gemini,general,131072,16384,text|image,true,false,false,standard,,,,,USD,0.05,,0.15,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-3-12b-it
 openrouter,OpenRouter,gemma-3-27b-it,Google: Gemma 3 27B,Gemini,general,131072,117964,text|image,true,false,false,standard,,,,,USD,0.07,0.04,0.275,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-3-27b-it
-openrouter,OpenRouter,gemma-3-4b-it,Google: Gemma 3 4B,Gemini,general,131072,16384,image|text,false,false,false,standard,,,,,USD,0.04,0.02,0.05,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-3-4b-it
+openrouter,OpenRouter,gemma-3-4b-it,Google: Gemma 3 4B,Gemini,general,131072,16384,text|image,false,false,false,standard,,,,,USD,0.04,0.02,0.05,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-3-4b-it
 openrouter,OpenRouter,gemma-3n-e4b-it,Google: Gemma 3n 4B,Gemini,general,32768,,text,false,false,false,standard,,,,,USD,0.06,,0.12,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-3n-e4b-it
 openrouter,OpenRouter,gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,Gemini,general,262144,235929,text|image|video,true,false,false,standard,,,,,USD,0.04704,0.0125,0.16954,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-4-26b-a4b-it
 openrouter,OpenRouter,gemma-4-26b-a4b-it-free,Google: Gemma 4 26B A4B  (free),Gemini,general,262144,32768,text|image|video,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/google/gemma-4-26b-a4b-it:free
@@ -2262,7 +2276,7 @@ openrouter,OpenRouter,ling-3-0-flash-fin,inclusionAI: Ling 3.0 Flash Fin,,genera
 openrouter,OpenRouter,ling-3-0-flash-fin-free,inclusionAI: Ling 3.0 Flash Fin (free),,general,262144,32768,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-flash-fin:free
 openrouter,OpenRouter,ling-3-0-flash-sante,inclusionAI: Ling 3.0 Flash Sante,,general,262144,32768,text,true,false,false,standard,,,,,USD,0.042,0.0084,0.1232,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-flash-sante
 openrouter,OpenRouter,ling-3-0-flash-sante-free,inclusionAI: Ling 3.0 Flash Sante (free),,general,262144,32768,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-flash-sante:free
-openrouter,OpenRouter,ling-3-0-flash-vl,inclusionAI: Ling 3.0 Flash VL,,general,131072,32768,text|image|video,true,false,false,standard,,,,,USD,0.06,0.012,0.18,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-flash-vl
+openrouter,OpenRouter,ling-3-0-flash-vl,inclusionAI: Ling 3.0 Flash VL,,general,131072,32768,image|video|text,true,false,false,standard,,,,,USD,0.06,0.012,0.18,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-flash-vl
 openrouter,OpenRouter,ling-3-0-flash-vl-free,inclusionAI: Ling 3.0 Flash VL (free),,general,262144,32768,text|image|video,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-flash-vl:free
 openrouter,OpenRouter,ling-3-0-tiny,inclusionAI: Ling 3.0 Tiny,,general,262144,250000,text,true,false,false,standard,,,,,USD,0.015,0.003,0.045,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-tiny
 openrouter,OpenRouter,ling-3-0-tiny-free,inclusionAI: Ling 3.0 Tiny (free),,general,262144,32768,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/inclusionai/ling-3.0-tiny:free
@@ -2306,15 +2320,15 @@ openrouter,OpenRouter,llama-3-8b-instruct,Meta: Llama 3 8B Instruct,Llama,genera
 openrouter,OpenRouter,llama-4-maverick,Meta: Llama 4 Maverick,Llama,general,524288,32768,image|text,true,false,false,standard,,,,,USD,0.35,0.17,1,,,,,,,,,,,,,,,https://openrouter.ai/meta-llama/llama-4-maverick
 openrouter,OpenRouter,llama-4-scout,Meta: Llama 4 Scout,Llama,general,1310720,16384,text|image,true,false,false,standard,,,,,USD,0.1,,0.3,,,,,,,,,,,,,,,https://openrouter.ai/meta-llama/llama-4-scout
 openrouter,OpenRouter,llama-guard-4-12b,Meta: Llama Guard 4 12B,Llama,general,163840,16384,text|image,false,false,false,standard,,,,,USD,0.18,,0.18,,,,,,,,,,,,,,,https://openrouter.ai/meta-llama/llama-guard-4-12b
-openrouter,OpenRouter,muse-ember,Meta: Muse Ember,,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,0.1,0.004,0.5,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-ember
+openrouter,OpenRouter,muse-ember,Meta: Muse Ember,,general,1048576,524288,text|image|audio|video,true,false,false,standard,,,,,USD,0.1,0.004,0.5,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-ember
 openrouter,OpenRouter,muse-glimmer-30b,Meta: Muse Glimmer 30B,,general,131072,117964,text|image,true,false,false,standard,,,,,USD,0.25,0.03,1.1,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-glimmer-30b
 openrouter,OpenRouter,muse-glimmer-30b-batch,Meta: Muse Glimmer 30B (batch),,general,131072,16384,text|image,true,false,false,standard,,,,,USD,0.24,0.032,0.96,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-glimmer-30b:batch
 openrouter,OpenRouter,muse-spark-1-1,Meta: Muse Spark 1.1,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,1.25,0.15,4.25,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-1.1
 openrouter,OpenRouter,muse-spark-1-2,Meta: Muse Spark 1.2,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,1.25,0.15,4.25,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-1.2
 openrouter,OpenRouter,muse-spark-1-2-contributor,Meta: Muse Spark 1.2 Contributor,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.1,0.002,0.2,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-1.2-contributor
 openrouter,OpenRouter,muse-spark-1-3,Meta: Muse Spark 1.3,,general,1048576,943718,image|text|video,true,false,false,standard,,,,,USD,1.25,0.15,4.25,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-1.3
-openrouter,OpenRouter,muse-spark-1-3-contributor,Meta: Muse Spark 1.3 Contributor,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.1,0.002,0.2,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-1.3-contributor
-openrouter,OpenRouter,muse-spark-open,Meta: Muse Spark Open,,general,1048576,943718,video|text|image|audio,true,false,false,standard,,,,,USD,1.25,0.15,4.25,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-open
+openrouter,OpenRouter,muse-spark-1-3-contributor,Meta: Muse Spark 1.3 Contributor,,general,1048576,943718,text|video|image,true,false,false,standard,,,,,USD,0.1,0.002,0.2,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-1.3-contributor
+openrouter,OpenRouter,muse-spark-open,Meta: Muse Spark Open,,general,1048576,943718,text|image|audio|video,true,false,false,standard,,,,,USD,1.25,0.15,4.25,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-spark-open
 openrouter,OpenRouter,muse-wonder,Meta: Muse Wonder,,general,1048576,943718,video|text|image|audio,true,false,false,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://openrouter.ai/meta/muse-wonder
 openrouter,OpenRouter,phi-4,Microsoft: Phi 4,,general,16384,14745,text,false,false,false,standard,,,,,USD,0.07,,0.14,,,,,,,,,,,,,,,https://openrouter.ai/microsoft/phi-4
 openrouter,OpenRouter,phi-4-mini-instruct,Microsoft: Phi 4 Mini Instruct,,general,131072,128000,text,false,false,false,standard,,,,,USD,0.08,,0.35,,,,,,,,,,,,,,,https://openrouter.ai/microsoft/phi-4-mini-instruct
@@ -2350,7 +2364,7 @@ openrouter,OpenRouter,mistral-large-4-0,Mistral: Mistral Large 4,Mistral,general
 openrouter,OpenRouter,mistral-medium-3,Mistral: Mistral Medium 3,Mistral,general,131072,104857,image|text,true,false,false,standard,,,,,USD,0.44,0.044,2.2,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-medium-3
 openrouter,OpenRouter,mistral-medium-3-1,Mistral: Mistral Medium 3.1,Mistral,general,131072,104857,text|image,true,false,false,standard,,,,,USD,0.44,0.044,2.2,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-medium-3.1
 openrouter,OpenRouter,mistral-medium-3-1-batch,Mistral: Mistral Medium 3.1 (batch),Mistral,general,131072,104857,text|image,true,false,false,standard,,,,,USD,0.2,0.02,1,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-medium-3.1:batch
-openrouter,OpenRouter,mistral-medium-3-5,Mistral: Mistral Medium 3.5,Mistral,general,262144,209715,image|text,true,false,false,standard,,,,,USD,1.5,,7.5,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-medium-3-5
+openrouter,OpenRouter,mistral-medium-3-5,Mistral: Mistral Medium 3.5,Mistral,general,262144,209715,text|image,true,false,false,standard,,,,,USD,1.5,,7.5,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-medium-3-5
 openrouter,OpenRouter,mistral-medium-3-5-batch,Mistral: Mistral Medium 3.5 (batch),Mistral,general,262144,209715,text|image,true,false,false,standard,,,,,USD,0.75,,3.75,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-medium-3-5:batch
 openrouter,OpenRouter,mistral-nemo,Mistral: Mistral Nemo,Mistral,general,131072,16384,text,true,false,false,standard,,,,,USD,0.01748,0.0114,0.0228,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-nemo
 openrouter,OpenRouter,mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,Mistral,general,32768,16384,text,false,false,false,standard,,,,,USD,0.05,,0.08,,,,,,,,,,,,,,,https://openrouter.ai/mistralai/mistral-small-24b-instruct-2501
@@ -2367,10 +2381,10 @@ openrouter,OpenRouter,moondream3-1-9b-a2b,Moondream: Moondream 3.1,,general,3200
 openrouter,OpenRouter,moondream3-preview,Moondream: Moondream 3 Preview,,general,32000,4096,text|image,false,false,false,standard,,,,,USD,0.3,,2.5,,,,,,,,,,,,,,,https://openrouter.ai/moondream/moondream3-preview
 openrouter,OpenRouter,kimi-k2,MoonshotAI: Kimi K2 0711,,general,131072,98304,text,true,false,false,standard,,,,,USD,0.57,,2.3,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2
 openrouter,OpenRouter,kimi-k2-0905,MoonshotAI: Kimi K2 0905,,general,262144,98304,text,true,false,false,standard,,,,,USD,0.6,,2.5,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2-0905
-openrouter,OpenRouter,kimi-k2-5,MoonshotAI: Kimi K2.5,,general,262144,131072,text|image,true,false,false,standard,,,,,USD,0.5,0.15,2.5,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.5
+openrouter,OpenRouter,kimi-k2-5,MoonshotAI: Kimi K2.5,,general,262144,235929,text|image,true,false,false,standard,,,,,USD,0.5,0.15,2.5,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.5
 openrouter,OpenRouter,kimi-k2-6,MoonshotAI: Kimi K2.6,,general,262144,235929,text|image,true,false,false,standard,,,,,USD,0.39,0.039,1.8,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.6
 openrouter,OpenRouter,kimi-k2-6-free,MoonshotAI: Kimi K2.6 (free),,general,262144,,text|image,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.6:free
-openrouter,OpenRouter,kimi-k2-7-code,MoonshotAI: Kimi K2.7 Code,,general,262144,235929,image|text,true,false,false,standard,,,,,USD,0.6,0.12,3,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.7-code
+openrouter,OpenRouter,kimi-k2-7-code,MoonshotAI: Kimi K2.7 Code,,general,262144,235929,text|image,true,false,false,standard,,,,,USD,0.6,0.12,3,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.7-code
 openrouter,OpenRouter,kimi-k2-7-code-batch,MoonshotAI: Kimi K2.7 Code (batch),,general,262144,235929,text|image,true,false,false,standard,,,,,USD,0.95,,4,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2.7-code:batch
 openrouter,OpenRouter,kimi-k2-thinking,MoonshotAI: Kimi K2 Thinking,,general,262144,98304,text,true,false,false,standard,,,,,USD,0.6,0.15,2.5,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k2-thinking
 openrouter,OpenRouter,kimi-k3,MoonshotAI: Kimi K3,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.1453,0.14,12.2894,,,,,,,,,,,,,,,https://openrouter.ai/moonshotai/kimi-k3
@@ -2405,11 +2419,11 @@ openrouter,OpenRouter,nemotron-3-5-content-safety,NVIDIA: Nemotron 3.5 Content S
 openrouter,OpenRouter,nemotron-3-5-content-safety-free,NVIDIA: Nemotron 3.5 Content Safety (free),,general,128000,8192,image|text,false,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-content-safety:free
 openrouter,OpenRouter,nemotron-3-5-lightning,NVIDIA: Nemotron 3.5 Lightning,,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.02,0.01,0.096,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-lightning
 openrouter,OpenRouter,nemotron-3-5-lightning-free,NVIDIA: Nemotron 3.5 Lightning (free),,general,1000000,65536,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-lightning:free
-openrouter,OpenRouter,nemotron-3-5-super-vl,NVIDIA: Nemotron 3.5 Super VL,,general,1048576,943718,image|video|text,true,false,false,standard,,,,,USD,0.06,0.01,0.35,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-super-vl
-openrouter,OpenRouter,nemotron-3-5-super-vl-free,NVIDIA: Nemotron 3.5 Super VL (free),,general,1000000,131072,text|image|video,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free
+openrouter,OpenRouter,nemotron-3-5-super-vl,NVIDIA: Nemotron 3.5 Super VL,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.06,0.01,0.35,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-super-vl
+openrouter,OpenRouter,nemotron-3-5-super-vl-free,NVIDIA: Nemotron 3.5 Super VL (free),,general,1000000,131072,video|text|image,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free
 openrouter,OpenRouter,nemotron-3-nano-30b-a3b,NVIDIA: Nemotron 3 Nano 30B A3B,,general,262144,235929,text,true,false,false,standard,,,,,USD,0.06,0.012,0.24,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b
 openrouter,OpenRouter,nemotron-3-nano-30b-a3b-free,NVIDIA: Nemotron 3 Nano 30B A3B (free),,general,256000,,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-nano-30b-a3b:free
-openrouter,OpenRouter,nemotron-3-nano-omni-30b-a3b-reasoning-free,NVIDIA: Nemotron 3 Nano Omni (free),,general,256000,65536,text|image|audio|video,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
+openrouter,OpenRouter,nemotron-3-nano-omni-30b-a3b-reasoning-free,NVIDIA: Nemotron 3 Nano Omni (free),,general,256000,65536,video|text|image|audio,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
 openrouter,OpenRouter,nemotron-3-super-120b-a12b,NVIDIA: Nemotron 3 Super,,general,262144,16384,text,true,false,false,standard,,,,,USD,0.075,,0.4,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b
 openrouter,OpenRouter,nemotron-3-super-120b-a12b-free,NVIDIA: Nemotron 3 Super (free),,general,262144,235929,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b:free
 openrouter,OpenRouter,nemotron-3-ultra-550b-a55b,NVIDIA: Nemotron 3 Ultra,,general,262144,235929,text,true,false,false,standard,,,,,USD,0.25,0.1,2,,,,,,,,,,,,,,,https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b
@@ -2437,7 +2451,7 @@ openrouter,OpenRouter,gpt-4o-2024-08-06,OpenAI: GPT-4o (2024-08-06),GPT,general,
 openrouter,OpenRouter,gpt-4o-2024-11-20,OpenAI: GPT-4o (2024-11-20),GPT,general,128000,16384,text|image,true,false,false,standard,,,,,USD,2.5,1.25,10,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o-2024-11-20
 openrouter,OpenRouter,gpt-4o-batch,OpenAI: GPT-4o (batch),GPT,general,128000,16384,text|image,true,false,false,standard,,,,,USD,1.25,0.625,5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o:batch
 openrouter,OpenRouter,gpt-4-0314,OpenAI: GPT-4 (older v0314),GPT,general,8191,4096,text,true,false,false,standard,,,,,USD,30,,60,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4-0314
-openrouter,OpenRouter,gpt-4o-mini,OpenAI: GPT-4o-mini,GPT,general,128000,16384,text|image,true,false,false,standard,,,,,USD,0.15,0.075,0.6,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o-mini
+openrouter,OpenRouter,gpt-4o-mini,OpenAI: GPT-4o-mini,GPT,general,128000,16384,image|text,true,false,false,standard,,,,,USD,0.15,0.075,0.6,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o-mini
 openrouter,OpenRouter,gpt-4o-mini-2024-07-18,OpenAI: GPT-4o-mini (2024-07-18),GPT,general,128000,16384,text|image,true,false,false,standard,,,,,USD,0.15,0.075,0.6,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o-mini-2024-07-18
 openrouter,OpenRouter,gpt-4o-mini-batch,OpenAI: GPT-4o-mini (batch),GPT,general,128000,16384,text|image,true,false,false,standard,,,,,USD,0.075,0.0375,0.3,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o-mini:batch
 openrouter,OpenRouter,gpt-4o-mini-search-preview,OpenAI: GPT-4o-mini Search Preview,GPT,general,128000,16384,text,false,false,false,standard,,,,,USD,0.15,,0.6,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-4o-mini-search-preview
@@ -2455,17 +2469,17 @@ openrouter,OpenRouter,gpt-5-1-codex-max,OpenAI: GPT-5.1-Codex-Max,GPT,general,40
 openrouter,OpenRouter,gpt-5-1-codex-mini,OpenAI: GPT-5.1-Codex-Mini,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.25,0.03,2,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.1-codex-mini
 openrouter,OpenRouter,gpt-5-2,OpenAI: GPT-5.2,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2
 openrouter,OpenRouter,gpt-5-2-batch,OpenAI: GPT-5.2 (batch),GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.875,0.0875,7,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2:batch
-openrouter,OpenRouter,gpt-5-2-chat,OpenAI: GPT-5.2 Chat,GPT,general,128000,32000,image|text,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-chat
-openrouter,OpenRouter,gpt-5-2-codex,OpenAI: GPT-5.2-Codex,GPT,general,400000,128000,image|text,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-codex
+openrouter,OpenRouter,gpt-5-2-chat,OpenAI: GPT-5.2 Chat,GPT,general,128000,32000,text|image,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-chat
+openrouter,OpenRouter,gpt-5-2-codex,OpenAI: GPT-5.2-Codex,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-codex
 openrouter,OpenRouter,gpt-5-2-pro,OpenAI: GPT-5.2 Pro,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,21,,168,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-pro
-openrouter,OpenRouter,gpt-5-2-pro-batch,OpenAI: GPT-5.2 Pro (batch),GPT,general,400000,128000,image|text,true,false,false,standard,,,,,USD,10.5,,84,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-pro:batch
+openrouter,OpenRouter,gpt-5-2-pro-batch,OpenAI: GPT-5.2 Pro (batch),GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,10.5,,84,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.2-pro:batch
 openrouter,OpenRouter,gpt-5-3-chat,OpenAI: GPT-5.3 Chat,GPT,general,128000,16384,text|image,true,false,false,standard,,,,,USD,1.75,,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.3-chat
-openrouter,OpenRouter,gpt-5-3-codex,OpenAI: GPT-5.3-Codex,GPT,general,400000,128000,image|text,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.3-codex
-openrouter,OpenRouter,gpt-5-4,OpenAI: GPT-5.4,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4
+openrouter,OpenRouter,gpt-5-3-codex,OpenAI: GPT-5.3-Codex,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,1.75,0.175,14,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.3-codex
+openrouter,OpenRouter,gpt-5-4,OpenAI: GPT-5.4,GPT,general,1050000,128000,image|text,true,false,false,standard,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4
 openrouter,OpenRouter,gpt-5-4-batch,OpenAI: GPT-5.4 (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,1.25,0.125,7.5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4:batch
-openrouter,OpenRouter,gpt-5-4-image-2,OpenAI: GPT-5.4 Image 2,GPT,general,272000,128000,image|text,false,false,false,standard,,,,,USD,8,2,15,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-image-2
+openrouter,OpenRouter,gpt-5-4-image-2,OpenAI: GPT-5.4 Image 2,GPT,general,272000,128000,text|image,false,false,false,standard,,,,,USD,8,2,15,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-image-2
 openrouter,OpenRouter,gpt-5-4-mini,OpenAI: GPT-5.4 Mini,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.75,0.075,4.5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-mini
-openrouter,OpenRouter,gpt-5-4-mini-batch,OpenAI: GPT-5.4 Mini (batch),GPT,general,400000,128000,image|text,true,false,false,standard,,,,,USD,0.375,0.0375,2.25,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-mini:batch
+openrouter,OpenRouter,gpt-5-4-mini-batch,OpenAI: GPT-5.4 Mini (batch),GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.375,0.0375,2.25,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-mini:batch
 openrouter,OpenRouter,gpt-5-4-nano,OpenAI: GPT-5.4 Nano,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.2,0.02,1.25,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-nano
 openrouter,OpenRouter,gpt-5-4-nano-batch,OpenAI: GPT-5.4 Nano (batch),GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.1,0.01,0.625,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-nano:batch
 openrouter,OpenRouter,gpt-5-4-pro,OpenAI: GPT-5.4 Pro,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,30,,180,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.4-pro
@@ -2484,7 +2498,7 @@ openrouter,OpenRouter,gpt-5-6-sol-pro,OpenAI: GPT-5.6 Sol Pro,GPT,general,105000
 openrouter,OpenRouter,gpt-5-6-sol-pro-batch,OpenAI: GPT-5.6 Sol Pro (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,2.5,0.25,15,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.6-sol-pro:batch
 openrouter,OpenRouter,gpt-5-6-terra,OpenAI: GPT-5.6 Terra,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.6-terra
 openrouter,OpenRouter,gpt-5-6-terra-batch,OpenAI: GPT-5.6 Terra (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,1,0.1,6,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.6-terra:batch
-openrouter,OpenRouter,gpt-5-6-terra-pro,OpenAI: GPT-5.6 Terra Pro,GPT,general,1050000,128000,image|text,true,false,false,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.6-terra-pro
+openrouter,OpenRouter,gpt-5-6-terra-pro,OpenAI: GPT-5.6 Terra Pro,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,2,0.2,12,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.6-terra-pro
 openrouter,OpenRouter,gpt-5-6-terra-pro-batch,OpenAI: GPT-5.6 Terra Pro (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,1,0.1,6,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5.6-terra-pro:batch
 openrouter,OpenRouter,gpt-5-batch,OpenAI: GPT-5 (batch),GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.625,0.0625,5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5:batch
 openrouter,OpenRouter,gpt-5-chat,OpenAI: GPT-5 Chat,GPT,general,128000,16384,text|image,false,false,false,standard,,,,,USD,1.25,,10,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-5-chat
@@ -2506,7 +2520,7 @@ openrouter,OpenRouter,gpt-6-1-terra,OpenAI: GPT-6.1 Terra,GPT,general,1050000,12
 openrouter,OpenRouter,gpt-6-1-terra-batch,OpenAI: GPT-6.1 Terra (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,0.5,0.025,2.5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.1-terra:batch
 openrouter,OpenRouter,gpt-6-1-terra-pro,OpenAI: GPT-6.1 Terra Pro,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,1,0.05,5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.1-terra-pro
 openrouter,OpenRouter,gpt-6-1-terra-pro-batch,OpenAI: GPT-6.1 Terra Pro (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,0.5,0.025,2.5,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.1-terra-pro:batch
-openrouter,OpenRouter,gpt-6-2-astra,OpenAI: GPT-6.2 Astra,GPT,general,1050000,128000,image|text,true,false,false,standard,,,,,USD,8,0.4,40,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.2-astra
+openrouter,OpenRouter,gpt-6-2-astra,OpenAI: GPT-6.2 Astra,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,8,0.4,40,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.2-astra
 openrouter,OpenRouter,gpt-6-2-astra-batch,OpenAI: GPT-6.2 Astra (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.2-astra:batch
 openrouter,OpenRouter,gpt-6-2-astra-pro,OpenAI: GPT-6.2 Astra Pro,GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,8,0.4,40,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.2-astra-pro
 openrouter,OpenRouter,gpt-6-2-astra-pro-batch,OpenAI: GPT-6.2 Astra Pro (batch),GPT,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,4,0.2,20,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-6.2-astra-pro:batch
@@ -2532,7 +2546,7 @@ openrouter,OpenRouter,gpt-audio-mini,OpenAI: GPT Audio Mini,GPT,general,128000,1
 openrouter,OpenRouter,gpt-chat-latest,OpenAI: GPT Chat Latest,GPT,general,400000,128000,text|image,true,false,false,standard,,,,,USD,5,0.5,30,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-chat-latest
 openrouter,OpenRouter,gpt-latest,OpenAI GPT Latest,,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,2,0.2,10,,,,,,,,,,,,,,,https://openrouter.ai/~openai/gpt-latest
 openrouter,OpenRouter,gpt-luna-latest,OpenAI: GPT Luna Latest,,general,1050000,128000,text|image,true,false,false,standard,,,,,USD,0.1,0.01,0.5,,,,,,,,,,,,,,,https://openrouter.ai/~openai/gpt-luna-latest
-openrouter,OpenRouter,gpt-mini-latest,OpenAI: GPT Mini Latest,,general,400000,128000,image|text,true,false,false,standard,,,,,USD,0.75,0.075,4.5,,,,,,,,,,,,,,,https://openrouter.ai/~openai/gpt-mini-latest
+openrouter,OpenRouter,gpt-mini-latest,OpenAI: GPT Mini Latest,,general,400000,128000,text|image,true,false,false,standard,,,,,USD,0.75,0.075,4.5,,,,,,,,,,,,,,,https://openrouter.ai/~openai/gpt-mini-latest
 openrouter,OpenRouter,gpt-oss-120b,OpenAI: gpt-oss-120b,GPT,general,131072,117964,text,true,false,false,standard,,,,,USD,0.03,0.015,0.15,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-oss-120b
 openrouter,OpenRouter,gpt-oss-120b-batch,OpenAI: gpt-oss-120b (batch),GPT,general,131072,117964,text,true,false,false,standard,,,,,USD,0.0296,,0.136,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-oss-120b:batch
 openrouter,OpenRouter,gpt-oss-120b-free,OpenAI: gpt-oss-120b (free),GPT,general,131072,131072,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/openai/gpt-oss-120b:free
@@ -2611,13 +2625,13 @@ openrouter,OpenRouter,qwen3-5-flash-02-23,Qwen: Qwen3.5-Flash,Qwen,general,10000
 openrouter,OpenRouter,qwen3-5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,Qwen,general,1000000,65536,text|image|video,true,false,false,standard,,,,,USD,0.26,,1.56,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.5-plus-02-15
 openrouter,OpenRouter,qwen3-5-plus-20260420,Qwen: Qwen3.5 Plus 2026-04-20,Qwen,general,1000000,65536,text|image|video,true,false,false,standard,,,,,USD,0.3,,1.8,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.5-plus-20260420
 openrouter,OpenRouter,qwen3-6-27b,Qwen: Qwen3.6 27B,Qwen,general,262144,65536,text|image|video,true,false,false,standard,,,,,USD,0.25,0.025,2,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.6-27b
-openrouter,OpenRouter,qwen3-6-35b-a3b,Qwen: Qwen3.6 35B A3B,Qwen,general,262144,235929,text|image|video,true,false,false,standard,,,,,USD,0.05,0.025,0.7,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.6-35b-a3b
+openrouter,OpenRouter,qwen3-6-35b-a3b,Qwen: Qwen3.6 35B A3B,Qwen,general,262144,65536,text|image|video,true,false,false,standard,,,,,USD,0.05,0.025,0.7,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.6-35b-a3b
 openrouter,OpenRouter,qwen3-6-flash,Qwen: Qwen3.6 Flash,Qwen,general,1000000,65536,text|image|video,true,false,false,standard,,,,,USD,0.1875,,1.125,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.6-flash
 openrouter,OpenRouter,qwen3-6-max-preview,Qwen: Qwen3.6 Max Preview,Qwen,general,262144,65536,text,true,false,false,standard,,,,,USD,1.027,,6.162,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.6-max-preview
 openrouter,OpenRouter,qwen3-6-plus,Qwen: Qwen3.6 Plus,Qwen,general,1000000,65536,text|video|image,true,false,false,standard,,,,,USD,0.325,,1.95,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.6-plus
 openrouter,OpenRouter,qwen3-7-flash,Qwen: Qwen3.7 Flash,Qwen,general,1000000,65536,text|image|video,true,false,false,standard,,,,,USD,0.03,0.006,0.13,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.7-flash
 openrouter,OpenRouter,qwen3-7-max,Qwen: Qwen3.7 Max,Qwen,general,1000000,131072,text,true,false,false,standard,,,,,USD,1.475,0.295,4.425,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.7-max
-openrouter,OpenRouter,qwen3-7-plus,Qwen: Qwen3.7 Plus,Qwen,general,1000000,131072,image|text,true,false,false,standard,,,,,USD,0.32,0.064,1.28,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.7-plus
+openrouter,OpenRouter,qwen3-7-plus,Qwen: Qwen3.7 Plus,Qwen,general,1000000,131072,text|image,true,false,false,standard,,,,,USD,0.32,0.064,1.28,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.7-plus
 openrouter,OpenRouter,qwen3-7-plus-batch,Qwen: Qwen3.7 Plus (batch),Qwen,general,262144,131072,text|image,true,false,false,standard,,,,,USD,0.23,,0.92,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.7-plus:batch
 openrouter,OpenRouter,qwen3-8-2-4t-a95b,Qwen: Qwen3.8 2.4T A95B,Qwen,general,1000000,900000,text,true,false,false,standard,,,,,USD,2,0.25,6,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.8-2.4t-a95b
 openrouter,OpenRouter,qwen3-8-2-4t-a95b-batch,Qwen: Qwen3.8 2.4T A95B (batch),Qwen,general,1010000,909000,text,true,false,false,standard,,,,,USD,2,0.25,6,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen3.8-2.4t-a95b:batch
@@ -2654,7 +2668,9 @@ openrouter,OpenRouter,qwen-plus,Qwen: Qwen-Plus,Qwen,general,1000000,32768,text,
 openrouter,OpenRouter,qwen-plus-2025-07-28,Qwen: Qwen Plus 0728,Qwen,general,1000000,32768,text,true,false,false,standard,,,,,USD,0.26,,0.78,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen-plus-2025-07-28
 openrouter,OpenRouter,qwen-plus-2025-07-28-thinking,Qwen: Qwen Plus 0728 (thinking),Qwen,general,1000000,32768,text,true,false,false,standard,,,,,USD,0.26,,0.78,,,,,,,,,,,,,,,https://openrouter.ai/qwen/qwen-plus-2025-07-28:thinking
 openrouter,OpenRouter,daisyrose-27b,RadixArk: DaisyRose 27B,,general,262144,235929,text|image,true,false,false,standard,,,,,USD,0.15,0.0375,1.875,,,,,,,,,,,,,,,https://openrouter.ai/radixark/daisyrose-27b
+openrouter,OpenRouter,flint-v1-1-free,Recursive: Flint 1.1 (free),,general,262144,235929,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/recursive/flint-v1.1:free
 openrouter,OpenRouter,flint-v1-0-free,Recursive: Flint (free),,general,262144,235929,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/recursive/flint-v1.0:free
+openrouter,OpenRouter,flint-latest-free,Recursive: Flint Latest (free),,general,262144,235929,text,true,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/~recursive/flint-latest:free
 openrouter,OpenRouter,beam-1-0-501b-a23b,Reflection: Beam 1.0 501B A23B,,general,1048576,131072,text,true,false,false,standard,,,,,USD,0.25,0.05,1,,,,,,,,,,,,,,,https://openrouter.ai/reflection/beam-1.0-501b-a23b
 openrouter,OpenRouter,reka-edge,Reka Edge,,general,16384,14745,video|text|image,true,false,false,standard,,,,,USD,0.1,,0.1,,,,,,,,,,,,,,,https://openrouter.ai/rekaai/reka-edge
 openrouter,OpenRouter,reka-flash-3,Reka Flash 3,,general,65536,58982,text,false,false,false,standard,,,,,USD,0.1,,0.2,,,,,,,,,,,,,,,https://openrouter.ai/rekaai/reka-flash-3
@@ -2684,7 +2700,7 @@ openrouter,OpenRouter,grok-4-5,SpaceXSI: Grok 4.5,Grok,general,500000,450000,tex
 openrouter,OpenRouter,grok-4-6,SpaceXSI: Grok 4.6,Grok,general,500000,450000,text|image,true,false,false,standard,,,,,USD,2,0.5,6,,,,,,,,,,,,,,,https://openrouter.ai/x-ai/grok-4.6
 openrouter,OpenRouter,grok-4-6-batch,SpaceXSI: Grok 4.6 (batch),Grok,general,500000,450000,text|image,true,false,false,standard,,,,,USD,1.6,0.4,4.8,,,,,,,,,,,,,,,https://openrouter.ai/x-ai/grok-4.6:batch
 openrouter,OpenRouter,grok-4-7,SpaceXSI: Grok 4.7,Grok,general,500000,450000,text|image,true,false,false,standard,,,,,USD,2,0.5,6,,,,,,,,,,,,,,,https://openrouter.ai/x-ai/grok-4.7
-openrouter,OpenRouter,grok-4-7-batch,SpaceXSI: Grok 4.7 (batch),Grok,general,500000,450000,text|image,true,false,false,standard,,,,,USD,1.6,0.4,4.8,,,,,,,,,,,,,,,https://openrouter.ai/x-ai/grok-4.7:batch
+openrouter,OpenRouter,grok-4-7-batch,SpaceXSI: Grok 4.7 (batch),Grok,general,500000,450000,image|text,true,false,false,standard,,,,,USD,1.6,0.4,4.8,,,,,,,,,,,,,,,https://openrouter.ai/x-ai/grok-4.7:batch
 openrouter,OpenRouter,step-3-5-flash,StepFun: Step 3.5 Flash,,general,262144,65536,text,true,false,false,standard,,,,,USD,0.1,,0.3,,,,,,,,,,,,,,,https://openrouter.ai/stepfun/step-3.5-flash
 openrouter,OpenRouter,step-3-7-flash,StepFun: Step 3.7 Flash,,general,256000,230400,text|image|video,true,false,false,standard,,,,,USD,0.2,0.04,1.15,,,,,,,,,,,,,,,https://openrouter.ai/stepfun/step-3.7-flash
 openrouter,OpenRouter,step-5,StepFun: Step 5,,general,1000000,64000,text|image|video,true,false,false,standard,,,,,USD,1,0.1,2.7,,,,,,,,,,,,,,,https://openrouter.ai/stepfun/step-5
@@ -2730,7 +2746,7 @@ openrouter,OpenRouter,grok-latest,xAI: Grok Latest,,general,500000,450000,text|i
 openrouter,OpenRouter,mimo-v2-5,Xiaomi: MiMo-V2.5,,general,1000000,65536,text|image|audio|video,true,false,false,standard,,,,,USD,0.4,0.08,2,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.5
 openrouter,OpenRouter,mimo-v2-5-pro,Xiaomi: MiMo-V2.5-Pro,,general,262144,235929,text,true,false,false,standard,,,,,USD,0.48,0.096,1.8,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.5-pro
 openrouter,OpenRouter,mimo-v2-6-flash,Xiaomi: MiMo-V2.6-Flash,,general,1048576,131072,text|image|audio|video,true,false,false,standard,,,,,USD,0.1,0.0028,0.28,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.6-flash
-openrouter,OpenRouter,mimo-v2-6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,,general,1048576,32768,audio|text|image|video,true,false,false,standard,,,,,USD,0.5,0.05,1,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd
+openrouter,OpenRouter,mimo-v2-6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,,general,1048576,32768,audio|text|image|video,true,false,false,standard,,,,,USD,0.25,0.025,0.5,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd
 openrouter,OpenRouter,mimo-v2-6-pro,Xiaomi: MiMo-V2.6-Pro,,general,1048576,131072,text|image|audio|video,true,false,false,standard,,,,,USD,0.387,0.00324,0.783,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.6-pro
 openrouter,OpenRouter,mimo-v2-6-pro-ultraspeed,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,,general,1048576,131072,text|image|audio|video,true,false,false,standard,,,,,USD,4.35,0.036,8.7,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2.6-pro-ultraspeed
 openrouter,OpenRouter,mimo-v2-flash,Xiaomi: MiMo-V2-Flash,,general,262144,65536,text,true,false,false,standard,,,,,USD,0.1,,0.3,,,,,,,,,,,,,,,https://openrouter.ai/xiaomi/mimo-v2-flash
@@ -2744,25 +2760,27 @@ openrouter,OpenRouter,glm-4-5-air-free,Z.ai: GLM 4.5 Air (free),,general,131072,
 openrouter,OpenRouter,glm-4-5v,Z.ai: GLM 4.5V,,general,65536,16384,text|image,true,false,false,standard,,,,,USD,0.6,0.11,1.8,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-4.5v
 openrouter,OpenRouter,glm-4-6,Z.ai: GLM 4.6,,general,202752,131072,text,true,false,false,standard,,,,,USD,0.43,0.08,1.75,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-4.6
 openrouter,OpenRouter,glm-4-6v,Z.ai: GLM 4.6V,,general,131072,32768,video|text|image,true,false,false,standard,,,,,USD,0.3,0.05,0.9,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-4.6v
-openrouter,OpenRouter,glm-4-7,Z.ai: GLM 4.7,,general,204800,131072,text,true,false,false,standard,,,,,USD,0.4,0.08,1.75,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-4.7
+openrouter,OpenRouter,glm-4-7,Z.ai: GLM 4.7,,general,202752,131072,text,true,false,false,standard,,,,,USD,0.4,0.08,1.75,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-4.7
 openrouter,OpenRouter,glm-4-7-flash,Z.ai: GLM 4.7 Flash,,general,131072,117964,text,true,false,false,standard,,,,,USD,0.06,0.01,0.4,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-4.7-flash
 openrouter,OpenRouter,glm-5,Z.ai: GLM 5,,general,204800,131072,text,true,false,false,standard,,,,,USD,0.6,0.12,1.92,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5
 openrouter,OpenRouter,glm-5-1,Z.ai: GLM 5.1,,general,204800,131072,text,true,false,false,standard,,,,,USD,0.9,0.09,2.9,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.1
 openrouter,OpenRouter,glm-5-2,Z.ai: GLM 5.2,,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.0069,0.13,2.61,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.2
 openrouter,OpenRouter,glm-5-2-batch,Z.ai: GLM 5.2 (batch),,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.322,0.109,0.989,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.2:batch
 openrouter,OpenRouter,glm-5-2-free,Z.ai: GLM 5.2 (free),,general,32768,29491,text,false,false,false,standard,,,,,USD,0,,0,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.2:free
-openrouter,OpenRouter,glm-5-3,Z.ai: GLM 5.3,,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.0698,0.0703,1.32,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3
+openrouter,OpenRouter,glm-5-3,Z.ai: GLM 5.3,,general,1048576,943718,text,true,false,false,standard,,,,,USD,0.0697,0.0689,1.4,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3
 openrouter,OpenRouter,glm-5-3-batch,Z.ai: GLM 5.3 (batch),,general,1048576,943717,text,true,false,false,standard,,,,,USD,0.28,0.061,1.249,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3:batch
-openrouter,OpenRouter,glm-5-3-flash,Z.ai: GLM 5.3 Flash,,general,1048576,943718,text|video|image,true,false,false,standard,,,,,USD,0.0356,0.03,0.0815,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-flash
+openrouter,OpenRouter,glm-5-3-flash,Z.ai: GLM 5.3 Flash,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.0356,0.03,0.0815,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-flash
 openrouter,OpenRouter,glm-5-3-flash-batch,Z.ai: GLM 5.3 Flash (batch),,general,1048576,943717,image|text|video,true,false,false,standard,,,,,USD,0.023,0.009,0.068,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-flash:batch
+openrouter,OpenRouter,glm-5-3-flash-tee,Z.ai: GLM 5.3 Flash (TEE),,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.08,0.012,0.5,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-flash:tee
 openrouter,OpenRouter,glm-5-3-flashx,Z.ai: GLM 5.3 FlashX,,general,1048576,131072,text|image|video,true,false,false,standard,,,,,USD,0.37,0.075,1.25,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-flashx
 openrouter,OpenRouter,glm-5-3-flashx-legal,Z.ai: GLM 5.3 FlashX Legal,,general,1048576,131072,text|image|video,true,false,false,standard,,,,,USD,0.37,0.075,1.25,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-flashx-legal
 openrouter,OpenRouter,glm-5-3-prime,Z.ai: GLM 5.3 Prime,,general,1000000,131072,text,true,false,false,standard,,,,,USD,1.68,0.336,5.28,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.3-prime
-openrouter,OpenRouter,glm-5-4,Z.ai: GLM 5.4,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.4,0.0744,2.464,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.4
+openrouter,OpenRouter,glm-5-4,Z.ai: GLM 5.4,,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,1.2,0.1,4,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5.4
 openrouter,OpenRouter,glm-5-turbo,Z.ai: GLM 5 Turbo,,general,202752,131072,text,true,false,false,standard,,,,,USD,1.2,0.24,4,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5-turbo
 openrouter,OpenRouter,glm-5v-turbo,Z.ai: GLM 5V Turbo,,general,202752,131072,image|video|text,true,false,false,standard,,,,,USD,1.2,0.24,4,,,,,,,,,,,,,,,https://openrouter.ai/z-ai/glm-5v-turbo
 openrouter,OpenRouter,glm-flash-latest,Z.ai: GLM Flash Latest,,general,1048576,131072,video|text|image,true,false,false,standard,,,,,USD,0.0356,0.03,0.0815,,,,,,,,,,,,,,,https://openrouter.ai/~z-ai/glm-flash-latest
-openrouter,OpenRouter,glm-latest,Z.ai: GLM Latest,,general,1048576,131072,image|video|text,true,false,false,standard,,,,,USD,0.4,0.0744,2.464,,,,,,,,,,,,,,,https://openrouter.ai/~z-ai/glm-latest
+openrouter,OpenRouter,glm-flash-latest-tee,Z.ai: GLM Flash Latest (TEE),,general,1048576,943718,text|image|video,true,false,false,standard,,,,,USD,0.0356,0.03,0.0815,,,,,,,,,,,,,,,https://openrouter.ai/~z-ai/glm-flash-latest:tee
+openrouter,OpenRouter,glm-latest,Z.ai: GLM Latest,,general,1048576,131072,image|video|text,true,false,false,standard,,,,,USD,1.2,0.1,4,,,,,,,,,,,,,,,https://openrouter.ai/~z-ai/glm-latest
 perplexity,Perplexity,sonar,Sonar,Perplexity,general,,,text,true,false,true,standard,,,,,USD,0.25,0.0625,2.5,,,,,,,,,,,,,,,https://docs.perplexity.ai/docs/agent-api/models.md
 perplexity,Perplexity,sonar-deep-research,Sonar Deep Research,Perplexity,general,,,text,true,false,false,standard,,,,,USD,2,,8,,,,,,,,,,,,,,,https://docs.perplexity.ai/docs/getting-started/pricing
 perplexity,Perplexity,sonar-pro,Sonar Pro,Perplexity,general,,,text,true,false,false,standard,,,,,USD,3,,15,,,,,,,,,,,,,,,https://docs.perplexity.ai/docs/getting-started/pricing
@@ -2821,8 +2839,8 @@ qwen,Qwen,fun-asr-flash-8k-realtime,fun-asr-flash-8k-realtime,Qwen,general,,,aud
 qwen,Qwen,fun-asr-mtl,fun-asr-mtl,Qwen,general,,,audio|transcription,false,false,false,standard,,,,china_mainland,CNY,,,,,,,,,0.792,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,fun-asr-mtl,fun-asr-mtl,Qwen,general,,,audio|transcription,false,false,false,standard,,,,international,CNY,,,,,,,,,0.936,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,fun-asr-mtl-realtime,fun-asr-mtl-realtime,Qwen,general,,,audio|transcription,false,false,false,standard,,,,china_mainland,CNY,,,,,,,,,1.188,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
-qwen,Qwen,fun-asr-realtime,fun-asr-realtime,Qwen,general,,,audio|transcription,false,false,false,standard,,,,international,CNY,,,,,,,,,2.376,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
-qwen,Qwen,fun-asr-realtime,fun-asr-realtime,Qwen,general,,,audio|transcription,false,false,false,standard,,,,china_mainland,CNY,,,,,,,,,1.188,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,fun-asr-realtime,fun-asr-realtime,Qwen,general,,,transcription|audio,false,false,false,standard,,,,international,CNY,,,,,,,,,2.376,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,fun-asr-realtime,fun-asr-realtime,Qwen,general,,,transcription|audio,false,false,false,standard,,,,china_mainland,CNY,,,,,,,,,1.188,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,glm-4-5,glm-4.5,Qwen,general,96000,,text,false,false,false,standard,0,32000,,china_mainland,CNY,3,,14,14,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,glm-4-5,glm-4.5,Qwen,general,96000,,text,false,false,false,standard,32000,96000,,china_mainland,CNY,4,,16,16,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,glm-4-5-air,glm-4.5-air,Qwen,general,96000,,text,false,false,false,standard,0,32000,,china_mainland,CNY,0.8,,6,6,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
@@ -2916,6 +2934,7 @@ qwen,Qwen,kimi-k2-thinking,kimi-k2-thinking,Qwen,general,,,text,false,false,fals
 qwen,Qwen,kimi-k3,kimi-k3,Qwen,general,,,text,false,false,false,standard,,,,china_mainland,CNY,20,,100,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kimi-k3,kimi-k3,Qwen,general,,,text,false,false,false,standard,,,,global,CNY,20,,100,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kimi-k3,kimi-k3,Qwen,general,,,text,false,false,false,standard,,,,international,CNY,21.875,,109.376,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kimi-k3,kimi-k3,Qwen,general,,,text,false,false,false,standard,,,,us,CNY,109.376,,,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kimi-k3-1-pro,kimi-k3.1-pro,Qwen,general,,,text,false,false,false,standard,,,,china_mainland,CNY,13,,68,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kimi-k3-1-pro,kimi-k3.1-pro,Qwen,general,,,text,false,false,false,standard,,,,global,CNY,13,,68,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kimi-k3-1-pro,kimi-k3.1-pro,Qwen,general,,,text,false,false,false,standard,,,,us,CNY,14.583,,72.917,,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
@@ -2942,6 +2961,12 @@ qwen,Qwen,kling-kling-v3-turbo-video-generation,kling/kling-v3-turbo-video-gener
 qwen,Qwen,kling-kling-v3-video-generation,kling/kling-v3-video-generation,Qwen,general,,,video,false,false,false,standard,,,1080P,china_mainland,CNY,,,,,,,,,,,,0.8,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kling-kling-v3-video-generation,kling/kling-v3-video-generation,Qwen,general,,,video,false,false,false,standard,,,4K,china_mainland,CNY,,,,,,,,,,,,3,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,kling-kling-v3-video-generation,kling/kling-v3-video-generation,Qwen,general,,,video,false,false,false,standard,,,720P,china_mainland,CNY,,,,,,,,,,,,0.6,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kling-kling-v4-omni-reference-video-generation,kling/kling-v4-omni-reference-video-generation,Qwen,general,,,video,false,false,false,standard,,,720P,china_mainland,CNY,,,,,,,,,,,,1,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kling-kling-v4-omni-reference-video-generation,kling/kling-v4-omni-reference-video-generation,Qwen,general,,,video,false,false,false,standard,,,1080P,china_mainland,CNY,,,,,,,,,,,,1.5,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kling-kling-v4-omni-reference-video-generation,kling/kling-v4-omni-reference-video-generation,Qwen,general,,,video,false,false,false,standard,,,4K,china_mainland,CNY,,,,,,,,,,,,3.5,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kling-kling-v4-video-generation,kling/kling-v4-video-generation,Qwen,general,,,video,false,false,false,standard,,,720P,china_mainland,CNY,,,,,,,,,,,,1,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kling-kling-v4-video-generation,kling/kling-v4-video-generation,Qwen,general,,,video,false,false,false,standard,,,1080P,china_mainland,CNY,,,,,,,,,,,,1.5,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
+qwen,Qwen,kling-kling-v4-video-generation,kling/kling-v4-video-generation,Qwen,general,,,video,false,false,false,standard,,,4K,china_mainland,CNY,,,,,,,,,,,,3.5,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,minimax-m2-1,MiniMax-M2.1,Qwen,general,,,text,false,false,false,standard,,,,china_mainland,CNY,2.1,,8.4,8.4,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,minimax-m2-5,MiniMax-M2.5,Qwen,general,,,text,false,false,false,standard,,,,china_mainland,CNY,2.1,,8.4,8.4,,,,,,,,,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
 qwen,Qwen,minimax-minimax-h3,MiniMax/MiniMax-H3,Qwen,general,,,video,false,false,false,standard,,,2K,china_mainland,CNY,,,,,,,,,,,,0.8,,,,,,https://help.aliyun.com/zh/model-studio/model-pricing
@@ -4020,7 +4045,7 @@ siliconflow,SiliconFlow,wan2-2-t2v-a14b,Wan-AI/Wan2.2-T2V-A14B,Wan,general,,,vid
 siliconflow,SiliconFlow,xing4-0-29b,XingChenAGI/Xing4.0-29B,,general,262144,,text,true,false,false,standard,,,,,CNY,0,,0,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
 siliconflow,SiliconFlow,xing4-1-preview,XingChenAGI/Xing4.1-Preview,,general,1048576,,audio,true,false,true,standard,,,,,CNY,0,0,0,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
 siliconflow,SiliconFlow,xing-audio4-0-asr-preview,XingChenAGI/Xing-Audio4.0-ASR-Preview,,general,,,text,false,false,false,standard,,,,,CNY,,,,,,,,,0.6048,,,,,,,,,https://siliconflow.cn/pricing
-siliconflow,SiliconFlow,xingchenasr-diarize-v3-0,XingChenAGI/XingChenASR-Diarize-V3.0,,general,,,audio|transcription,false,false,false,standard,,,,,CNY,0,,,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
+siliconflow,SiliconFlow,xingchenasr-diarize-v3-0,XingChenAGI/XingChenASR-Diarize-V3.0,,general,,,transcription|audio,false,false,false,standard,,,,,CNY,0,,,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
 siliconflow,SiliconFlow,xingchenasr-v3-2,XingChenAGI/XingChenASR-V3.2,,general,,,transcription|audio,false,false,false,standard,,,,,CNY,0,,,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
 siliconflow,SiliconFlow,xingchenasr-v3-2-ultra,XingChenAGI/XingChenASR-V3.2-Ultra,,general,,,transcription|audio,false,false,false,standard,,,,,CNY,0,,,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
 siliconflow,SiliconFlow,xingchengsr-v1-0,XingChenAGI/XingChenGSR-V1.0,,general,,,text|image,false,false,false,standard,,,,,CNY,0,,,,,,,,,,,,,,,,,https://siliconflow.cn/pricing
@@ -4062,11 +4087,11 @@ volcano-ark,Volcano Ark,deepseek-v3-2,deepseek-v3.2,DeepSeek,general,128000,,tex
 volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,batch,,,,,CNY,1,0.02,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,batch,,,空闲时段,,CNY,0.5,0.02,2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,batch,,,高峰时段,,CNY,1,0.04,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,flex,,,,,CNY,1,0.02,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,flex,,,空闲时段,,CNY,0.5,0.02,2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,flex,,,高峰时段,,CNY,1,0.04,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,standard,,,空闲时段,,CNY,0.8,0.016,3.2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,standard,,,高峰时段,,CNY,1.6,0.032,6.4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,flex,,,,,CNY,1,0.02,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,standard,,,空闲时段,,CNY,1,0.02,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,deepseek-v4-1-flash,deepseek-v4-1-flash,DeepSeek,general,,,text,true,true,true,standard,,,高峰时段,,CNY,2,0.04,8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-flash,deepseek-v4-flash 正式版,DeepSeek,general,,,text,true,true,true,batch,,,,,CNY,1.5,0.1,4.5,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-flash,deepseek-v4-flash 正式版,DeepSeek,general,,,text,true,true,true,flex,,,,,CNY,1.5,0.1,4.5,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,deepseek-v4-flash,deepseek-v4-flash 正式版,DeepSeek,general,,,text,true,true,true,priority,,,,,CNY,2,0.4,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
@@ -4127,12 +4152,12 @@ volcano-ark,Volcano Ark,doubao-seed-2-0-code,doubao-seed-2.0-code,Doubao,general
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,batch,0,32000,"输入长度 [0, 32]",,CNY,0.3,0.12,1.8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,batch,32000,128000,"输入长度 (32, 128]",,CNY,0.45,0.18,2.7,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,batch,128000,256000,"输入长度 (128, 256]",,CNY,0.9,0.36,5.4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,flex,128000,256000,"输入长度 (128, 256]",,CNY,0.9,0.36,5.4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,flex,0,32000,"输入长度 [0, 32]",,CNY,0.3,0.12,1.8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,flex,32000,128000,"输入长度 (32, 128]",,CNY,0.45,0.18,2.7,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,flex,0,32000,"输入长度 [0, 32]",,CNY,0.3,0.12,1.8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,flex,128000,256000,"输入长度 (128, 256]",,CNY,0.9,0.36,5.4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,priority,0,32000,"输入长度 [0, 32]",,CNY,1.2,0.24,7.2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,priority,32000,128000,"输入长度 (32, 128]",,CNY,1.8,0.36,10.8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,priority,128000,256000,"输入长度 (128, 256]",,CNY,3.6,0.72,21.6,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,priority,32000,128000,"输入长度 (32, 128]",,CNY,1.8,0.36,10.8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,standard,32000,128000,"输入长度 (32, 128]",,CNY,0.9,0.18,5.4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,standard,128000,256000,"输入长度 (128, 256]",,CNY,1.8,0.36,10.8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-lite,doubao-seed-2.0-lite,Doubao,general,256000,,text,true,true,true,standard,0,32000,"输入长度 [0, 32]",,CNY,0.6,0.12,3.6,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
@@ -4140,11 +4165,11 @@ volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,batch,32000,128000,"输入长度 (32, 128]",,CNY,0.2,0.08,2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,batch,128000,256000,"输入长度 (128, 256]",,CNY,0.4,0.16,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,flex,128000,256000,"输入长度 (128, 256]",,CNY,0.4,0.16,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,flex,0,32000,"输入长度 [0, 32]",,CNY,0.1,0.04,1,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,flex,32000,128000,"输入长度 (32, 128]",,CNY,0.2,0.08,2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,flex,0,32000,"输入长度 [0, 32]",,CNY,0.1,0.04,1,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,priority,128000,256000,"输入长度 (128, 256]",,CNY,1.6,0.32,16,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,priority,0,32000,"输入长度 [0, 32]",,CNY,0.4,0.08,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,priority,32000,128000,"输入长度 (32, 128]",,CNY,0.8,0.16,8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,priority,128000,256000,"输入长度 (128, 256]",,CNY,1.6,0.32,16,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,standard,0,32000,"输入长度 [0, 32]",,CNY,0.2,0.04,2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,standard,32000,128000,"输入长度 (32, 128]",,CNY,0.4,0.08,4,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-mini,doubao-seed-2.0-mini,Doubao,general,256000,,text,true,true,true,standard,128000,256000,"输入长度 (128, 256]",,CNY,0.8,0.16,8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
@@ -4154,9 +4179,9 @@ volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,2
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,flex,0,32000,"输入长度 [0, 32]",,CNY,1.6,0.64,8,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,flex,32000,128000,"输入长度 (32, 128]",,CNY,2.4,0.96,12,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,flex,128000,256000,"输入长度 (128, 256]",,CNY,4.8,1.92,24,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
+volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,priority,0,32000,"输入长度 [0, 32]",,CNY,9.6,1.92,48,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,priority,32000,128000,"输入长度 (32, 128]",,CNY,14.4,2.88,72,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,priority,128000,256000,"输入长度 (128, 256]",,CNY,28.8,5.76,144,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
-volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,priority,0,32000,"输入长度 [0, 32]",,CNY,9.6,1.92,48,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,standard,0,32000,"输入长度 [0, 32]",,CNY,3.2,0.64,16,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,standard,32000,128000,"输入长度 (32, 128]",,CNY,4.8,0.96,24,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,doubao-seed-2-0-pro,doubao-seed-2.0-pro,Doubao,general,256000,,text,true,true,true,standard,128000,256000,"输入长度 (128, 256]",,CNY,9.6,1.92,48,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
@@ -4231,8 +4256,8 @@ volcano-ark,Volcano Ark,kimi-k3-1-pro,kimi-k3.1-pro,Doubao,general,,,text,true,f
 volcano-ark,Volcano Ark,seedance-1-0-pro,Seedance 1.0 pro,Seedance,video,,,video,false,false,false,standard,,,,,CNY,,,15,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 volcano-ark,Volcano Ark,seedance-1-0-pro-fast,Seedance 1.0 pro fast,Seedance,video,,,video,false,false,false,standard,,,,,CNY,,,4.2,,,,,,,,,,,,,,,https://www.volcengine.com/docs/82379/1544106
 xai,xAI,grok-4.20-0309-non-reasoning,grok-4.20-0309-non-reasoning,Grok,general,1000000,,image|text,true,true,true,standard,,,,,USD,1.25,0.2,2.5,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
-xai,xAI,grok-4.20-0309-reasoning,grok-4.20-0309-reasoning,Grok,general,1000000,,image|text,true,true,true,standard,,,,,USD,1.25,0.2,2.5,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
-xai,xAI,grok-4.20-multi-agent-0309,grok-4.20-multi-agent-0309,Grok,general,1000000,,text|image,true,true,true,standard,,,,,USD,1.25,0.2,2.5,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
+xai,xAI,grok-4.20-0309-reasoning,grok-4.20-0309-reasoning,Grok,general,1000000,,text|image,true,true,true,standard,,,,,USD,1.25,0.2,2.5,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
+xai,xAI,grok-4.20-multi-agent-0309,grok-4.20-multi-agent-0309,Grok,general,1000000,,image|text,true,true,true,standard,,,,,USD,1.25,0.2,2.5,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
 xai,xAI,grok-4.3,grok-4.3,Grok,general,1000000,,text|image,true,true,true,standard,,,,,USD,1.25,0.2,2.5,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
 xai,xAI,grok-4.5,grok-4.5,Grok,general,500000,,text|image,true,true,true,standard,,,,,USD,2,0.3,6,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
 xai,xAI,grok-4.6,grok-4.6,Grok,general,500000,,text|image,true,true,true,standard,,,,,USD,2,0.5,6,,,,,,,,,,,,,,,https://docs.x.ai/developers/models
